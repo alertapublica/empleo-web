@@ -1,0 +1,22 @@
+name: Proponer un organismo
+description: Una entidad del sector público que publica ofertas de empleo en su web
+title: "Organismo: "
+labels: [organismo]
+body:
+  - type: input
+    id: nombre
+    attributes:
+      label: Organismo
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Página de empleo
+      description: Dirección de la página oficial donde publica sus ofertas
+    validations:
+      required: true
+  - type: textarea
+    id: notas
+    attributes:
+      label: Algo más

@@ -1,0 +1,22 @@
+name: Barrera de accesibilidad
+description: Algo de la web que no se puede usar con un lector de pantalla, el teclado, ampliación u otra ayuda técnica
+labels: [accesibilidad]
+body:
+  - type: input
+    id: pagina
+    attributes:
+      label: Página
+    validations:
+      required: true
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué ocurre
+      description: Qué intentaba hacer y qué lo impidió
+    validations:
+      required: true
+  - type: input
+    id: ayuda
+    attributes:
+      label: Navegador y ayuda técnica
+      description: Por ejemplo, Firefox con NVDA, o Safari en iPhone con VoiceOver

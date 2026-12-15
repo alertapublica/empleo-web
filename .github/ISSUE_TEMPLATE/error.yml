@@ -1,0 +1,19 @@
+name: Error
+description: Una oferta mal leída, un plazo que no cuadra, una fuente que no se actualiza o un fallo de la web
+labels: [error]
+body:
+  - type: input
+    id: ficha
+    attributes:
+      label: Enlace en alertapublica.es
+  - type: input
+    id: oficial
+    attributes:
+      label: Enlace oficial
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué ocurre
+      description: Qué se ve y qué debería verse
+    validations:
+      required: true

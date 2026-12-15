@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Vulnerabilidad
+    url: https://github.com/alertapublica/empleo-web/security/advisories/new
+    about: Por aviso privado, nunca en una incidencia pública.
