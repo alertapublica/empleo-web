@@ -6,7 +6,7 @@ Portal independiente y **no oficial** que reúne las ofertas de empleo de empres
 
 **Web: <https://alertapublica.es/>**
 
-Este repositorio publica la web y la API con GitHub Pages (rama `gh-pages`, que se sustituye entera en cada actualización) y recoge las incidencias del portal. El código que lee las webs oficiales no está aquí.
+Este repositorio publica la web y la API con GitHub Pages (rama `gh-pages`, que se sustituye entera en cada actualización) y recoge las incidencias del portal.
 
 ## Incidencias
 
