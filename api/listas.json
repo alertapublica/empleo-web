@@ -1,0 +1,1368 @@
+{
+ "version": 1,
+ "licencia": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.es). Los textos y enlaces de cada oferta y comunicado pertenecen a su organismo.",
+ "documentacion": "https://alertapublica.es/datos/",
+ "generado": "2026-12-19T11:16:50+00:00",
+ "comunidades": [
+  {
+   "ccaa": "01",
+   "nombre": "Andalucía"
+  },
+  {
+   "ccaa": "02",
+   "nombre": "Aragón"
+  },
+  {
+   "ccaa": "03",
+   "nombre": "Asturias"
+  },
+  {
+   "ccaa": "04",
+   "nombre": "Illes Balears"
+  },
+  {
+   "ccaa": "05",
+   "nombre": "Canarias"
+  },
+  {
+   "ccaa": "06",
+   "nombre": "Cantabria"
+  },
+  {
+   "ccaa": "07",
+   "nombre": "Castilla y León"
+  },
+  {
+   "ccaa": "08",
+   "nombre": "Castilla-La Mancha"
+  },
+  {
+   "ccaa": "09",
+   "nombre": "Cataluña"
+  },
+  {
+   "ccaa": "10",
+   "nombre": "Comunitat Valenciana"
+  },
+  {
+   "ccaa": "11",
+   "nombre": "Extremadura"
+  },
+  {
+   "ccaa": "12",
+   "nombre": "Galicia"
+  },
+  {
+   "ccaa": "13",
+   "nombre": "Comunidad de Madrid"
+  },
+  {
+   "ccaa": "14",
+   "nombre": "Región de Murcia"
+  },
+  {
+   "ccaa": "15",
+   "nombre": "Comunidad Foral de Navarra"
+  },
+  {
+   "ccaa": "16",
+   "nombre": "País Vasco"
+  },
+  {
+   "ccaa": "17",
+   "nombre": "La Rioja"
+  },
+  {
+   "ccaa": "18",
+   "nombre": "Ceuta"
+  },
+  {
+   "ccaa": "19",
+   "nombre": "Melilla"
+  }
+ ],
+ "provincias": [
+  {
+   "provincia": "01",
+   "nombre": "Álava",
+   "ccaa": "16"
+  },
+  {
+   "provincia": "02",
+   "nombre": "Albacete",
+   "ccaa": "08"
+  },
+  {
+   "provincia": "03",
+   "nombre": "Alicante",
+   "ccaa": "10"
+  },
+  {
+   "provincia": "04",
+   "nombre": "Almería",
+   "ccaa": "01"
+  },
+  {
+   "provincia": "05",
+   "nombre": "Ávila",
+   "ccaa": "07"
+  },
+  {
+   "provincia": "06",
+   "nombre": "Badajoz",
+   "ccaa": "11"
+  },
+  {
+   "provincia": "07",
+   "nombre": "Illes Balears",
+   "ccaa": "04"
+  },
+  {
+   "provincia": "08",
+   "nombre": "Barcelona",
+   "ccaa": "09"
+  },
+  {
+   "provincia": "09",
+   "nombre": "Burgos",
+   "ccaa": "07"
+  },
+  {
+   "provincia": "10",
+   "nombre": "Cáceres",
+   "ccaa": "11"
+  },
+  {
+   "provincia": "11",
+   "nombre": "Cádiz",
+   "ccaa": "01"
+  },
+  {
+   "provincia": "12",
+   "nombre": "Castellón",
+   "ccaa": "10"
+  },
+  {
+   "provincia": "13",
+   "nombre": "Ciudad Real",
+   "ccaa": "08"
+  },
+  {
+   "provincia": "14",
+   "nombre": "Córdoba",
+   "ccaa": "01"
+  },
+  {
+   "provincia": "15",
+   "nombre": "A Coruña",
+   "ccaa": "12"
+  },
+  {
+   "provincia": "16",
+   "nombre": "Cuenca",
+   "ccaa": "08"
+  },
+  {
+   "provincia": "17",
+   "nombre": "Girona",
+   "ccaa": "09"
+  },
+  {
+   "provincia": "18",
+   "nombre": "Granada",
+   "ccaa": "01"
+  },
+  {
+   "provincia": "19",
+   "nombre": "Guadalajara",
+   "ccaa": "08"
+  },
+  {
+   "provincia": "20",
+   "nombre": "Gipuzkoa",
+   "ccaa": "16"
+  },
+  {
+   "provincia": "21",
+   "nombre": "Huelva",
+   "ccaa": "01"
+  },
+  {
+   "provincia": "22",
+   "nombre": "Huesca",
+   "ccaa": "02"
+  },
+  {
+   "provincia": "23",
+   "nombre": "Jaén",
+   "ccaa": "01"
+  },
+  {
+   "provincia": "24",
+   "nombre": "León",
+   "ccaa": "07"
+  },
+  {
+   "provincia": "25",
+   "nombre": "Lleida",
+   "ccaa": "09"
+  },
+  {
+   "provincia": "26",
+   "nombre": "La Rioja",
+   "ccaa": "17"
+  },
+  {
+   "provincia": "27",
+   "nombre": "Lugo",
+   "ccaa": "12"
+  },
+  {
+   "provincia": "28",
+   "nombre": "Madrid",
+   "ccaa": "13"
+  },
+  {
+   "provincia": "29",
+   "nombre": "Málaga",
+   "ccaa": "01"
+  },
+  {
+   "provincia": "30",
+   "nombre": "Murcia",
+   "ccaa": "14"
+  },
+  {
+   "provincia": "31",
+   "nombre": "Navarra",
+   "ccaa": "15"
+  },
+  {
+   "provincia": "32",
+   "nombre": "Ourense",
+   "ccaa": "12"
+  },
+  {
+   "provincia": "33",
+   "nombre": "Asturias",
+   "ccaa": "03"
+  },
+  {
+   "provincia": "34",
+   "nombre": "Palencia",
+   "ccaa": "07"
+  },
+  {
+   "provincia": "35",
+   "nombre": "Las Palmas",
+   "ccaa": "05"
+  },
+  {
+   "provincia": "36",
+   "nombre": "Pontevedra",
+   "ccaa": "12"
+  },
+  {
+   "provincia": "37",
+   "nombre": "Salamanca",
+   "ccaa": "07"
+  },
+  {
+   "provincia": "38",
+   "nombre": "Santa Cruz de Tenerife",
+   "ccaa": "05"
+  },
+  {
+   "provincia": "39",
+   "nombre": "Cantabria",
+   "ccaa": "06"
+  },
+  {
+   "provincia": "40",
+   "nombre": "Segovia",
+   "ccaa": "07"
+  },
+  {
+   "provincia": "41",
+   "nombre": "Sevilla",
+   "ccaa": "01"
+  },
+  {
+   "provincia": "42",
+   "nombre": "Soria",
+   "ccaa": "07"
+  },
+  {
+   "provincia": "43",
+   "nombre": "Tarragona",
+   "ccaa": "09"
+  },
+  {
+   "provincia": "44",
+   "nombre": "Teruel",
+   "ccaa": "02"
+  },
+  {
+   "provincia": "45",
+   "nombre": "Toledo",
+   "ccaa": "08"
+  },
+  {
+   "provincia": "46",
+   "nombre": "Valencia",
+   "ccaa": "10"
+  },
+  {
+   "provincia": "47",
+   "nombre": "Valladolid",
+   "ccaa": "07"
+  },
+  {
+   "provincia": "48",
+   "nombre": "Bizkaia",
+   "ccaa": "16"
+  },
+  {
+   "provincia": "49",
+   "nombre": "Zamora",
+   "ccaa": "07"
+  },
+  {
+   "provincia": "50",
+   "nombre": "Zaragoza",
+   "ccaa": "02"
+  },
+  {
+   "provincia": "51",
+   "nombre": "Ceuta",
+   "ccaa": "18"
+  },
+  {
+   "provincia": "52",
+   "nombre": "Melilla",
+   "ccaa": "19"
+  }
+ ],
+ "municipios": [
+  {
+   "municipio": "06083",
+   "nombre": "Mérida",
+   "provincia": "06",
+   "ccaa": "11"
+  },
+  {
+   "municipio": "07040",
+   "nombre": "Palma",
+   "provincia": "07",
+   "ccaa": "04"
+  },
+  {
+   "municipio": "08184",
+   "nombre": "Rubí",
+   "provincia": "08",
+   "ccaa": "09"
+  },
+  {
+   "municipio": "11004",
+   "nombre": "Algeciras",
+   "provincia": "11",
+   "ccaa": "01"
+  },
+  {
+   "municipio": "11028",
+   "nombre": "Puerto Real",
+   "provincia": "11",
+   "ccaa": "01"
+  },
+  {
+   "municipio": "11031",
+   "nombre": "San Fernando",
+   "provincia": "11",
+   "ccaa": "01"
+  },
+  {
+   "municipio": "11033",
+   "nombre": "San Roque",
+   "provincia": "11",
+   "ccaa": "01"
+  },
+  {
+   "municipio": "12040",
+   "nombre": "Castellón de la Plana",
+   "provincia": "12",
+   "ccaa": "10"
+  },
+  {
+   "municipio": "13011",
+   "nombre": "Almadén",
+   "provincia": "13",
+   "ccaa": "08"
+  },
+  {
+   "municipio": "15001",
+   "nombre": "Abegondo",
+   "provincia": "15",
+   "ccaa": "12"
+  },
+  {
+   "municipio": "15036",
+   "nombre": "Ferrol",
+   "provincia": "15",
+   "ccaa": "12"
+  },
+  {
+   "municipio": "15078",
+   "nombre": "Santiago de Compostela",
+   "provincia": "15",
+   "ccaa": "12"
+  },
+  {
+   "municipio": "17145",
+   "nombre": "Ribes de Freser",
+   "provincia": "17",
+   "ccaa": "09"
+  },
+  {
+   "municipio": "18183",
+   "nombre": "Válor",
+   "provincia": "18",
+   "ccaa": "01"
+  },
+  {
+   "municipio": "21021",
+   "nombre": "Cartaya",
+   "provincia": "21",
+   "ccaa": "01"
+  },
+  {
+   "municipio": "23005",
+   "nombre": "Andújar",
+   "provincia": "23",
+   "ccaa": "01"
+  },
+  {
+   "municipio": "23904",
+   "nombre": "Santiago-Pontones",
+   "provincia": "23",
+   "ccaa": "01"
+  },
+  {
+   "municipio": "25082",
+   "nombre": "Espot",
+   "provincia": "25",
+   "ccaa": "09"
+  },
+  {
+   "municipio": "26089",
+   "nombre": "Logroño",
+   "provincia": "26",
+   "ccaa": "17"
+  },
+  {
+   "municipio": "27031",
+   "nombre": "Monforte de Lemos",
+   "provincia": "27",
+   "ccaa": "12"
+  },
+  {
+   "municipio": "28013",
+   "nombre": "Aranjuez",
+   "provincia": "28",
+   "ccaa": "13"
+  },
+  {
+   "municipio": "28074",
+   "nombre": "Leganés",
+   "provincia": "28",
+   "ccaa": "13"
+  },
+  {
+   "municipio": "28092",
+   "nombre": "Móstoles",
+   "provincia": "28",
+   "ccaa": "13"
+  },
+  {
+   "municipio": "28115",
+   "nombre": "Pozuelo de Alarcón",
+   "provincia": "28",
+   "ccaa": "13"
+  },
+  {
+   "municipio": "28127",
+   "nombre": "Las Rozas de Madrid",
+   "provincia": "28",
+   "ccaa": "13"
+  },
+  {
+   "municipio": "28130",
+   "nombre": "San Fernando de Henares",
+   "provincia": "28",
+   "ccaa": "13"
+  },
+  {
+   "municipio": "29015",
+   "nombre": "Antequera",
+   "provincia": "29",
+   "ccaa": "01"
+  },
+  {
+   "municipio": "30016",
+   "nombre": "Cartagena",
+   "provincia": "30",
+   "ccaa": "14"
+  },
+  {
+   "municipio": "31201",
+   "nombre": "Pamplona",
+   "provincia": "31",
+   "ccaa": "15"
+  },
+  {
+   "municipio": "33024",
+   "nombre": "Gijón",
+   "provincia": "33",
+   "ccaa": "03"
+  },
+  {
+   "municipio": "33031",
+   "nombre": "Langreo",
+   "provincia": "33",
+   "ccaa": "03"
+  },
+  {
+   "municipio": "33035",
+   "nombre": "Llanera",
+   "provincia": "33",
+   "ccaa": "03"
+  },
+  {
+   "municipio": "33044",
+   "nombre": "Oviedo",
+   "provincia": "33",
+   "ccaa": "03"
+  },
+  {
+   "municipio": "33067",
+   "nombre": "Sobrescobio",
+   "provincia": "33",
+   "ccaa": "03"
+  },
+  {
+   "municipio": "35012",
+   "nombre": "Mogán",
+   "provincia": "35",
+   "ccaa": "05"
+  },
+  {
+   "municipio": "35026",
+   "nombre": "Telde",
+   "provincia": "35",
+   "ccaa": "05"
+  },
+  {
+   "municipio": "36028",
+   "nombre": "Meis",
+   "provincia": "36",
+   "ccaa": "12"
+  },
+  {
+   "municipio": "37167",
+   "nombre": "Juzbado",
+   "provincia": "37",
+   "ccaa": "07"
+  },
+  {
+   "municipio": "37272",
+   "nombre": "Saelices el Chico",
+   "provincia": "37",
+   "ccaa": "07"
+  },
+  {
+   "municipio": "39055",
+   "nombre": "Potes",
+   "provincia": "39",
+   "ccaa": "06"
+  },
+  {
+   "municipio": "39075",
+   "nombre": "Santander",
+   "provincia": "39",
+   "ccaa": "06"
+  },
+  {
+   "municipio": "41021",
+   "nombre": "Camas",
+   "provincia": "41",
+   "ccaa": "01"
+  },
+  {
+   "municipio": "41086",
+   "nombre": "San Juan de Aznalfarache",
+   "provincia": "41",
+   "ccaa": "01"
+  },
+  {
+   "municipio": "45165",
+   "nombre": "Talavera de la Reina",
+   "provincia": "45",
+   "ccaa": "08"
+  },
+  {
+   "municipio": "46095",
+   "nombre": "Caudete de las Fuentes",
+   "provincia": "46",
+   "ccaa": "10"
+  },
+  {
+   "municipio": "46171",
+   "nombre": "Moncada",
+   "provincia": "46",
+   "ccaa": "10"
+  },
+  {
+   "municipio": "46190",
+   "nombre": "Paterna",
+   "provincia": "46",
+   "ccaa": "10"
+  },
+  {
+   "municipio": "50067",
+   "nombre": "Calatayud",
+   "provincia": "50",
+   "ccaa": "02"
+  }
+ ],
+ "paises": [
+  {
+   "pais": "CR",
+   "nombre": "Costa Rica"
+  },
+  {
+   "pais": "ES",
+   "nombre": "España"
+  },
+  {
+   "pais": "MX",
+   "nombre": "México"
+  },
+  {
+   "pais": "PE",
+   "nombre": "Perú"
+  }
+ ],
+ "organismos": [
+  {
+   "id": "sepi",
+   "nombre": "SEPI",
+   "grupo": "sepi",
+   "url": "https://www.sepi.es/es/empleo-publico"
+  },
+  {
+   "id": "tragsa",
+   "nombre": "Grupo Tragsa",
+   "grupo": "sepi",
+   "url": "https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/Paginas/default.aspx"
+  },
+  {
+   "id": "efe",
+   "nombre": "Agencia EFE",
+   "grupo": "sepi",
+   "url": "https://agenciaefe.es/empleo-efe-indefinido/"
+  },
+  {
+   "id": "correos",
+   "nombre": "Grupo Correos",
+   "grupo": "sepi",
+   "url": "https://empleo.correos.com/"
+  },
+  {
+   "id": "navantia",
+   "nombre": "Navantia",
+   "grupo": "sepi",
+   "url": "https://empleo.navantia.es/"
+  },
+  {
+   "id": "enusa",
+   "nombre": "Enusa",
+   "grupo": "sepi",
+   "url": "https://www.enusa.es/trabaja-con-nosotros/"
+  },
+  {
+   "id": "rtve",
+   "nombre": "Corporación RTVE",
+   "grupo": "sepi",
+   "url": "https://convocatorias.rtve.es/"
+  },
+  {
+   "id": "enresa",
+   "nombre": "Enresa",
+   "grupo": "sepi",
+   "url": "https://www.enresa.es/esp/empleo"
+  },
+  {
+   "id": "etsa",
+   "nombre": "ETSA",
+   "grupo": "sepi",
+   "url": "https://www.etsa.es/trabaja-con-nosotros/"
+  },
+  {
+   "id": "cetarsa",
+   "nombre": "Cetarsa",
+   "grupo": "sepi",
+   "url": "https://www.cetarsa.es/empleo-2026/"
+  },
+  {
+   "id": "cofivacasa",
+   "nombre": "Cofivacasa",
+   "grupo": "sepi",
+   "url": "https://cofivacasa.com/empleo-publico/"
+  },
+  {
+   "id": "zarzuela",
+   "nombre": "Hipódromo de la Zarzuela",
+   "grupo": "sepi",
+   "url": "https://www.hipodromodelazarzuela.es/informacion-corporativa"
+  },
+  {
+   "id": "mercasa",
+   "nombre": "Mercasa",
+   "grupo": "sepi",
+   "url": "https://www.mercasa.es/que-es-mercasa/unete-a-mercasa/"
+  },
+  {
+   "id": "hunosa",
+   "nombre": "Grupo Hunosa",
+   "grupo": "sepi",
+   "url": "https://www.hunosa.es/empleo-publico/"
+  },
+  {
+   "id": "sepides",
+   "nombre": "Sepides",
+   "grupo": "sepi",
+   "url": "https://sepides.es/empleo"
+  },
+  {
+   "id": "mayasa",
+   "nombre": "Mayasa",
+   "grupo": "sepi",
+   "url": "https://mayasa.es/trabaja-con-nosotros/"
+  },
+  {
+   "id": "enaire",
+   "nombre": "ENAIRE",
+   "grupo": "estatal",
+   "url": "https://empleo.enaire.es/empleo/"
+  },
+  {
+   "id": "aena",
+   "nombre": "Aena",
+   "grupo": "estatal",
+   "url": "https://empleo.aena.es/empleo/"
+  },
+  {
+   "id": "puertos",
+   "nombre": "Puertos del Estado",
+   "grupo": "estatal",
+   "url": "https://www.puertos.es/institucional/recursos-humanos/ofertas-de-empleo?offer_type=108"
+  },
+  {
+   "id": "apb",
+   "nombre": "Autoridad Portuaria de Barcelona",
+   "grupo": "estatal",
+   "url": "https://seleccio.portdebarcelona.cat/es/web/seleccio/llistat-ofertes"
+  },
+  {
+   "id": "senasa",
+   "nombre": "SENASA",
+   "grupo": "estatal",
+   "url": "https://www.senasa.es/index.php?idPag=5&lang=es-ES"
+  },
+  {
+   "id": "isdefe",
+   "nombre": "ISDEFE",
+   "grupo": "estatal",
+   "url": "https://seleccionisdefe.es/puestos"
+  },
+  {
+   "id": "fnmt",
+   "nombre": "FNMT-RCM",
+   "grupo": "estatal",
+   "url": "https://www.fnmt.es/ofertas-de-empleo/ofertas-de-empleo-publico"
+  },
+  {
+   "id": "cesce",
+   "nombre": "CESCE",
+   "grupo": "estatal",
+   "url": "https://www.cesce.es/es/corporativo/trabaja-en-cesce"
+  },
+  {
+   "id": "mercasturias",
+   "nombre": "Mercasturias",
+   "grupo": "estatal",
+   "url": "https://www.mercasturias.com/ofertas_empleo.htm"
+  },
+  {
+   "id": "adif",
+   "nombre": "ADIF y ADIF Alta Velocidad",
+   "grupo": "estatal",
+   "url": "https://www.adif.es/empleo"
+  },
+  {
+   "id": "renfe",
+   "nombre": "Renfe",
+   "grupo": "estatal",
+   "url": "https://empleo.renfe.com/"
+  },
+  {
+   "id": "ineco",
+   "nombre": "Ineco",
+   "grupo": "estatal",
+   "url": "https://www.ineco.com/ineco/talento/ofertas-de-empleo-publico"
+  },
+  {
+   "id": "fgc",
+   "nombre": "FGC",
+   "grupo": "autonomica",
+   "url": "https://treballar.fgc.cat/go/CONVOCATORIES/814602/"
+  },
+  {
+   "id": "fgv",
+   "nombre": "FGV (Ferrocarrils de la Generalitat Valenciana)",
+   "grupo": "autonomica",
+   "url": "https://www.fgv.es/la-empresa/trabaja-con-nosotros/convocatorias/convocatorias-en-proceso-fgv/"
+  },
+  {
+   "id": "gpex",
+   "nombre": "GPEX (Gestión Pública de Extremadura)",
+   "grupo": "autonomica",
+   "url": "https://candidato.gpex.es/index.php?modulo=ofertas_publico&pagina=index.php"
+  },
+  {
+   "id": "gesplan",
+   "nombre": "GESPLAN",
+   "grupo": "autonomica",
+   "url": "https://www.gesplan.es/trabaja-en-gesplan/"
+  },
+  {
+   "id": "sarga",
+   "nombre": "SARGA",
+   "grupo": "autonomica",
+   "url": "https://www.sarga.es/ofertas-de-empleo-especifico/"
+  },
+  {
+   "id": "serpa",
+   "nombre": "SERPA",
+   "grupo": "autonomica",
+   "url": "https://www.serpasa.es/empleo/ofertas.htm"
+  },
+  {
+   "id": "canal",
+   "nombre": "Canal de Isabel II",
+   "grupo": "autonomica",
+   "url": "https://www.convocatoriascanaldeisabelsegunda.es/puestos"
+  },
+  {
+   "id": "veiasa",
+   "nombre": "VEIASA (Verificaciones Industriales de Andalucía)",
+   "grupo": "autonomica",
+   "url": "https://www.veiasa.es/es/la-empresa/selecci%C3%B3n-de-personal"
+  },
+  {
+   "id": "ccma",
+   "nombre": "3Cat (Corporació Catalana de Mitjans Audiovisuals)",
+   "grupo": "autonomica",
+   "url": "https://seleccio.3cat.cat/seleccio/index.jsf"
+  },
+  {
+   "id": "andalucia",
+   "nombre": "Junta de Andalucía (entidades instrumentales)",
+   "grupo": "autonomica",
+   "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo.html"
+  },
+  {
+   "id": "tmb",
+   "nombre": "TMB (Transports Metropolitans de Barcelona)",
+   "grupo": "local",
+   "url": "https://www.tmb.cat/ca/treball-i-practiques"
+  },
+  {
+   "id": "emt",
+   "nombre": "EMT Madrid",
+   "grupo": "local",
+   "url": "https://www.emtmadrid.es/Empresa/Empleo"
+  },
+  {
+   "id": "bsm",
+   "nombre": "BSM (Barcelona de Serveis Municipals)",
+   "grupo": "local",
+   "url": "https://creix.bsmsa.cat/"
+  },
+  {
+   "id": "emasesa",
+   "nombre": "EMASESA (Aguas de Sevilla)",
+   "grupo": "local",
+   "url": "https://www.emasesa.com/canal-empleo-concursos-publicos/"
+  },
+  {
+   "id": "emacsa",
+   "nombre": "EMACSA (Aguas de Córdoba)",
+   "grupo": "local",
+   "url": "https://cuestionarios.emacsa.es/Index"
+  },
+  {
+   "id": "ciber",
+   "nombre": "CIBER (Centro de Investigación Biomédica en Red)",
+   "grupo": "investigacion",
+   "url": "https://www.ciberisciii.es/empleo"
+  },
+  {
+   "id": "idibell",
+   "nombre": "IDIBELL",
+   "grupo": "investigacion",
+   "url": "https://idibell.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/DetalleTipoConvocatoria/OE?Estado=T"
+  },
+  {
+   "id": "idibaps",
+   "nombre": "FRCB-IDIBAPS",
+   "grupo": "investigacion",
+   "url": "https://www.clinicbarcelona.org/ca/idibaps/carrera-professional-idibaps/ofertes-de-treball"
+  },
+  {
+   "id": "fisabio",
+   "nombre": "FISABIO",
+   "grupo": "investigacion",
+   "url": "https://fisabio.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/DetalleTipoConvocatoria/EMPLEO?Estado=A"
+  },
+  {
+   "id": "idival",
+   "nombre": "IDIVAL",
+   "grupo": "investigacion",
+   "url": "https://aplicacionesidival.idival.org/ConvocatoriasPropias/es/Convocatorias/DetalleTipoConvocatoria/EMPLEO?Estado=T"
+  },
+  {
+   "id": "idisna",
+   "nombre": "IdiSNA",
+   "grupo": "investigacion",
+   "url": "https://www.idisna.es/rrhh/empleo"
+  },
+  {
+   "id": "idisba",
+   "nombre": "IdISBa (Institut d'Investigació Sanitària Illes Balears)",
+   "grupo": "investigacion",
+   "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/"
+  },
+  {
+   "id": "ibsal",
+   "nombre": "IBSAL (FIBSAL)",
+   "grupo": "investigacion",
+   "url": "https://ibsal.es/convocatorias-de-empleo/"
+  },
+  {
+   "id": "navarrabiomed",
+   "nombre": "Navarrabiomed (Fundación Miguel Servet)",
+   "grupo": "investigacion",
+   "url": "https://navarrabiomed.es/es/empleo"
+  },
+  {
+   "id": "fundesalud",
+   "nombre": "FUNDESALUD",
+   "grupo": "investigacion",
+   "url": "https://fundesalud.es/ofertas-de-empleo/"
+  },
+  {
+   "id": "iisaragon",
+   "nombre": "IIS Aragón",
+   "grupo": "investigacion",
+   "url": "https://www.iisaragon.es/empleo/"
+  },
+  {
+   "id": "lafe",
+   "nombre": "IIS La Fe",
+   "grupo": "investigacion",
+   "url": "https://www.iislafe.es/es/talento/empleo/page/1"
+  },
+  {
+   "id": "irb",
+   "nombre": "IRB Barcelona",
+   "grupo": "investigacion",
+   "url": "https://recruitment.irbbarcelona.org/"
+  },
+  {
+   "id": "ciqus",
+   "nombre": "CiQUS (USC)",
+   "grupo": "investigacion",
+   "url": "https://ciqus.usc.gal/es/ofertas-de-empleo"
+  },
+  {
+   "id": "cimus",
+   "nombre": "CiMUS (USC)",
+   "grupo": "investigacion",
+   "url": "https://cimus.usc.gal/es/empleo"
+  },
+  {
+   "id": "fisevi",
+   "nombre": "FISEVI",
+   "grupo": "investigacion",
+   "url": "https://fisevi.com/ofertas-de-empleo/"
+  },
+  {
+   "id": "imib",
+   "nombre": "IMIB (FFIS)",
+   "grupo": "investigacion",
+   "url": "https://rrhh.ffis.es/"
+  },
+  {
+   "id": "irycis",
+   "nombre": "IRYCIS",
+   "grupo": "investigacion",
+   "url": "https://www.irycis.org/es/irycis/fundacion/empleo/"
+  },
+  {
+   "id": "cnic",
+   "nombre": "CNIC (Centro Nacional de Investigaciones Cardiovasculares)",
+   "grupo": "investigacion",
+   "url": "https://www.cnic.es/es/empleo/ofertas-empleo"
+  },
+  {
+   "id": "idis",
+   "nombre": "IDIS (Instituto de Investigación Sanitaria de Santiago)",
+   "grupo": "investigacion",
+   "url": "https://empleo.idisantiago.es/ofertastrabajo/publicadas"
+  },
+  {
+   "id": "galiciasur",
+   "nombre": "IIS Galicia Sur (Fundación Biomédica Galicia Sur)",
+   "grupo": "investigacion",
+   "url": "https://www.iisgaliciasur.es/es/fundacion-biomedica/recursos-humanos/empleo/"
+  },
+  {
+   "id": "fibao",
+   "nombre": "FIBAO (Fundación para la Investigación Biosanitaria de Andalucía Oriental)",
+   "grupo": "investigacion",
+   "url": "https://www.fibao.es/ofertas/todas/"
+  },
+  {
+   "id": "imas12",
+   "nombre": "i+12 (FIBH12O)",
+   "grupo": "investigacion",
+   "url": "https://fibh12o.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/DetalleTipoConvocatoria/rh?Estado=A"
+  },
+  {
+   "id": "cesga",
+   "nombre": "CESGA (Centro de Supercomputación de Galicia)",
+   "grupo": "investigacion",
+   "url": "https://emprego.cesga.es/"
+  },
+  {
+   "id": "iisgm",
+   "nombre": "IiSGM (Instituto de Investigación Sanitaria Gregorio Marañón)",
+   "grupo": "investigacion",
+   "url": "https://iisgm.com/ofertas-de-empleo/"
+  },
+  {
+   "id": "imdea-energia",
+   "nombre": "IMDEA Energía",
+   "grupo": "investigacion",
+   "url": "https://jobs.energy.imdea.org/es"
+  },
+  {
+   "id": "ifapa",
+   "nombre": "IFAPA",
+   "grupo": "investigacion",
+   "url": "https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/personas-estructuras-y-servicios/empleo-publico"
+  },
+  {
+   "id": "furioja",
+   "nombre": "Fundación de la Universidad de La Rioja",
+   "grupo": "investigacion",
+   "url": "https://fundacion.unirioja.es/transparencia/ofertas-empleo"
+  },
+  {
+   "id": "ua",
+   "nombre": "Universidad de Alicante",
+   "grupo": "universidades",
+   "url": "https://ssp.ua.es/es/selecinvest/"
+  },
+  {
+   "id": "uhu",
+   "nombre": "Universidad de Huelva",
+   "grupo": "universidades",
+   "url": "https://www.uhu.es/personal-tecnico-apoyo/oferta-de-empleo"
+  },
+  {
+   "id": "uvigo",
+   "nombre": "Universidade de Vigo",
+   "grupo": "universidades",
+   "url": "https://secretaria.uvigo.gal/uv/web/convocatoria/public/categoria/investigar"
+  },
+  {
+   "id": "usc",
+   "nombre": "Universidade de Santiago de Compostela",
+   "grupo": "universidades",
+   "url": "https://www.usc.gal/es/investigar-en-la-usc/convocatorias"
+  },
+  {
+   "id": "udc",
+   "nombre": "Universidade da Coruña",
+   "grupo": "universidades",
+   "url": "https://sede.udc.gal/services/electronic_board/category/7"
+  },
+  {
+   "id": "upf",
+   "nombre": "Universitat Pompeu Fabra",
+   "grupo": "universidades",
+   "url": "https://www.upf.edu/web/personal/ofertes-pas"
+  },
+  {
+   "id": "unirioja",
+   "nombre": "Universidad de La Rioja",
+   "grupo": "universidades",
+   "url": "https://www.unirioja.es/administracion-y-servicios/servicio-de-gestion-de-la-investigacion/contrato-cargo-a-proyectos/"
+  },
+  {
+   "id": "uco",
+   "nombre": "Universidad de Córdoba",
+   "grupo": "universidades",
+   "url": "https://www.uco.es/investigacion/portal/convocatorias-de-contratos"
+  },
+  {
+   "id": "uji",
+   "nombre": "Universitat Jaume I",
+   "grupo": "universidades",
+   "url": "https://www.uji.es/seu/info-adm/tao/?pFechaIni=&pFechaFin=&pCategoria=14&pTextoCercar=&pAccion="
+  },
+  {
+   "id": "unileon",
+   "nombre": "Universidad de León",
+   "grupo": "universidades",
+   "url": "https://www.unileon.es/convocatorias-ptgas-pdi"
+  },
+  {
+   "id": "uv",
+   "nombre": "Universitat de València",
+   "grupo": "universidades",
+   "url": "https://www.uv.es/uvweb/transparencia-uv/es/personas/ptgas/puestos-trabajo-oferta-empleo/convocatorias-seleccion/convocatorias-pas-investigacion/introduccion-1285948740057.html"
+  },
+  {
+   "id": "udl",
+   "nombre": "Universitat de Lleida",
+   "grupo": "universidades",
+   "url": "https://www.recercaitransferencia.udl.cat/ca/convocatories/contractes-postdoctorals/"
+  },
+  {
+   "id": "ull",
+   "nombre": "Universidad de La Laguna",
+   "grupo": "universidades",
+   "url": "https://www.ull.es/portal/convocatorias/categorias/contratos-laborales-con-cargo-a-proyectos/"
+  }
+ ],
+ "areas": [
+  {
+   "id": "admin",
+   "nombre": "Administración y gestión"
+  },
+  {
+   "id": "aeroespacial",
+   "nombre": "Aeronáutica, espacio y defensa"
+  },
+  {
+   "id": "comercial",
+   "nombre": "Comercial y atención al público"
+  },
+  {
+   "id": "comunicacion",
+   "nombre": "Comunicación, audiovisual y cultura"
+  },
+  {
+   "id": "obras",
+   "nombre": "Construcción, obras y arquitectura"
+  },
+  {
+   "id": "economia",
+   "nombre": "Economía, finanzas y estadística"
+  },
+  {
+   "id": "tic",
+   "nombre": "Informática y telecomunicaciones"
+  },
+  {
+   "id": "ingenieria",
+   "nombre": "Ingeniería industrial y energía"
+  },
+  {
+   "id": "investigacion",
+   "nombre": "Investigación y laboratorio"
+  },
+  {
+   "id": "juridico",
+   "nombre": "Jurídico"
+  },
+  {
+   "id": "ambiente",
+   "nombre": "Medio ambiente, agro y pesca"
+  },
+  {
+   "id": "oficios",
+   "nombre": "Oficios, operarios y mantenimiento"
+  },
+  {
+   "id": "personas",
+   "nombre": "Recursos humanos, formación y PRL"
+  },
+  {
+   "id": "sanidad",
+   "nombre": "Sanidad"
+  },
+  {
+   "id": "seguridad",
+   "nombre": "Seguridad y emergencias"
+  },
+  {
+   "id": "transporte",
+   "nombre": "Transporte, náutica y logística"
+  }
+ ],
+ "perfiles": [
+  {
+   "id": "datos",
+   "nombre": "Datos y bioinformática"
+  },
+  {
+   "id": "sanitario",
+   "nombre": "Enfermería y sanitario"
+  },
+  {
+   "id": "ensayos",
+   "nombre": "Ensayos clínicos"
+  },
+  {
+   "id": "gestion",
+   "nombre": "Gestión y administración"
+  },
+  {
+   "id": "investigador",
+   "nombre": "Investigador/a (postdoctoral y sénior)"
+  },
+  {
+   "id": "predoctoral",
+   "nombre": "Predoctoral y en formación"
+  },
+  {
+   "id": "tecnico",
+   "nombre": "Técnico/a de laboratorio y apoyo"
+  }
+ ],
+ "grupos": [
+  {
+   "id": "sepi",
+   "nombre": "Grupo SEPI"
+  },
+  {
+   "id": "estatal",
+   "nombre": "Otras empresas del Estado"
+  },
+  {
+   "id": "autonomica",
+   "nombre": "Empresas públicas autonómicas"
+  },
+  {
+   "id": "local",
+   "nombre": "Empresas públicas locales"
+  },
+  {
+   "id": "investigacion",
+   "nombre": "Fundaciones y centros de investigación"
+  },
+  {
+   "id": "universidades",
+   "nombre": "Universidades públicas"
+  }
+ ],
+ "tipos_contrato": [
+  {
+   "id": "temporal",
+   "nombre": "Temporal"
+  },
+  {
+   "id": "indefinido",
+   "nombre": "Indefinido"
+  },
+  {
+   "id": "practicas",
+   "nombre": "Prácticas"
+  },
+  {
+   "id": "beca",
+   "nombre": "Beca"
+  },
+  {
+   "id": "bolsa",
+   "nombre": "Bolsa de empleo"
+  }
+ ],
+ "tipos_proceso": [
+  {
+   "id": "tasa",
+   "nombre": "Tasa de reposición"
+  },
+  {
+   "id": "oep",
+   "nombre": "Oferta de empleo público"
+  },
+  {
+   "id": "bolsa",
+   "nombre": "Bolsa de empleo"
+  },
+  {
+   "id": "otro",
+   "nombre": "Proceso selectivo"
+  }
+ ],
+ "accesos": [
+  {
+   "id": "libre",
+   "nombre": "Acceso libre"
+  },
+  {
+   "id": "interna",
+   "nombre": "Promoción interna"
+  }
+ ],
+ "sistemas": [
+  {
+   "id": "concurso-oposicion",
+   "nombre": "Concurso-oposición"
+  },
+  {
+   "id": "oposicion",
+   "nombre": "Oposición"
+  },
+  {
+   "id": "concurso",
+   "nombre": "Concurso de méritos"
+  }
+ ],
+ "estados_proceso": [
+  {
+   "id": "abierto",
+   "nombre": "Inscripción abierta"
+  },
+  {
+   "id": "curso",
+   "nombre": "En curso"
+  },
+  {
+   "id": "no_consta",
+   "nombre": "No consta el plazo de inscripción"
+  },
+  {
+   "id": "finalizado",
+   "nombre": "Finalizado"
+  },
+  {
+   "id": "retirado",
+   "nombre": "Sin novedades en la web oficial"
+  }
+ ]
+}

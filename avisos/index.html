@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; img-src 'self'; base-uri 'none'; form-action 'self' https://avisos.alertapublica.es">
+<title>Recibir avisos · Empleo Público Abierto</title>
+<meta name="description" content="Avisos de las ofertas nuevas de los organismos incluidos en este portal, por comunidad autónoma, área u organismo.">
+<link rel="canonical" href="https://alertapublica.es/avisos/">
+<meta property="og:url" content="https://alertapublica.es/avisos/">
+<meta property="og:image" content="https://alertapublica.es/assets/tarjeta.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Empleo Público Abierto">
+<meta property="og:title" content="Recibir avisos">
+<meta property="og:description" content="Avisos de las ofertas nuevas de los organismos incluidos en este portal, por comunidad autónoma, área u organismo.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Empleo Público Abierto">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/estilos.css">
+<script src="../assets/tema.js"></script>
+<link rel="icon" href="../assets/icono.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/icono-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="../assets/icono-180.png">
+<link rel="alternate" type="application/rss+xml" title="Todas las novedades" href="../feed.xml">
+</head>
+<body id="arriba">
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<header class="sitio">
+<div class="ancho cab">
+<a class="marca" href="../"><img src="../assets/icono.svg" alt="" width="28" height="28"><span class="marca-texto">Empleo Público Abierto</span></a>
+<div class="cab-acciones">
+<button type="button" id="btn-aa" class="btn-cab" aria-haspopup="dialog" hidden><span class="aa" aria-hidden="true">Aa</span> <span class="aa-texto">Apariencia</span></button>
+<button type="button" id="btn-menu" class="btn-cab" hidden aria-expanded="false" aria-controls="nav-principal">Menú</button>
+</div>
+<nav id="nav-principal" class="principal" aria-label="Principal"><ul><li><a href="../">Ofertas</a></li><li><a href="../investigacion/">Investigación</a></li><li><a href="../becas/">Becas</a></li><li><a href="../organismos/">Organismos</a></li><li><a href="../avisos/" aria-current="page">Avisos</a></li></ul></nav>
+</div></header>
+<main id="contenido" class="ancho" tabindex="-1">
+<h1>Recibir avisos de ofertas nuevas</h1>
+<p>Puede recibir los avisos de tres formas:</p>
+<ul class="vias">
+<li><a href="#telegram"><strong>Por Telegram</strong><span>Un bot le envía un mensaje cuando se publica una oferta que cumple sus criterios.</span></a></li>
+<li><a href="#correo"><strong>Por correo electrónico</strong><span>Dos resúmenes al día entre semana, mañana y tarde, y uno en fin de semana, con las ofertas que cumplen sus criterios.</span></a></li>
+<li><a href="#rss"><strong>Por RSS</strong><span>Siga una lista desde su lector de RSS, sin registrarse ni facilitar datos personales.</span></a></li>
+</ul>
+<h2 id="telegram">Por Telegram</h2>
+<ol>
+<li>Abra <a href="https://t.me/empleo_aapp_bot">@empleo_aapp_bot</a> en Telegram y pulse «Iniciar».</li>
+<li>Escriba <code>/nuevo</code> y responda a las preguntas: palabras del título, áreas, teletrabajo, becas, comunidades autónomas o el extranjero, y organismos. Puede omitir las que no le interesen.</li>
+<li>A partir de ese momento, el bot le enviará un mensaje cada vez que se publique una oferta que cumpla sus criterios.</li>
+</ol>
+<p>La oferta debe cumplir todos los criterios elegidos: «analista» y Galicia avisa solo de las ofertas de analista en Galicia. Si elige organismos, también puede recibir los comunicados de sus procesos selectivos; a ellos se aplican las palabras (en el nombre del proceso y en el comunicado) y las comunidades, si el proceso indica la suya.</p>
+<p>Las becas y las ofertas en el extranjero solo se avisan si se piden: puede recibirlas además de las otras ofertas o solo ellas.</p>
+<p>Las palabras se buscan en el título por su comienzo y sin distinguir tildes: «ingenier» encuentra «Ingeniero/a» e «Ingeniera». El título se compara tal como lo publica cada organismo, por lo que las ofertas en inglés o en catalán solo coinciden con palabras en ese idioma.</p>
+<p>El bot avisa de las ofertas nuevas y de las que se vuelven a publicar. Los cambios de plazo o de número de plazas solo se notifican por RSS.</p>
+<p>Puede tener hasta 10 avisos. Con <code>/avisos</code> puede consultar y borrar sus avisos, y con <code>/ayuda</code>, obtener la explicación completa. El bot solo guarda el identificador del chat y sus criterios; con <code>/baja</code> se borran de inmediato. Más información en <a href="../acerca/#datos-personales">Datos personales</a>.</p>
+<h2 id="correo">Por correo electrónico</h2>
+<p>Recibirá como mucho dos correos al día de lunes a viernes, hacia las 7:00 y las 19:30, y uno los sábados y domingos, hacia las 20:30 (con el horario de verano, una hora más tarde), solo cuando haya ofertas nuevas o vueltas a publicar que cumplan sus criterios. La oferta debe cumplir todos los apartados que elija y, dentro de cada uno, basta con una opción. Los apartados que deje en blanco no filtran.</p>
+<form class="form-correo" method="post" action="https://avisos.alertapublica.es/correo/alta">
+<p><label for="correo-direccion">Correo electrónico</label>
+<input id="correo-direccion" name="correo" type="email" autocomplete="email" required></p>
+<p><label for="correo-palabras">Palabras del título <span class="dato">(separadas por comas)</span></label>
+<input id="correo-palabras" name="palabras" type="text" autocomplete="off" aria-describedby="ayuda-palabras">
+<span id="ayuda-palabras" class="dato">Se buscan por su comienzo y sin distinguir tildes: «ingenier» encuentra «Ingeniero/a» e «Ingeniera». Hasta 10.</span></p>
+<fieldset><legend>Áreas</legend>
+<div class="opciones">
+<label class="casilla"><input type="checkbox" name="areas" value="admin"> Administración y gestión</label>
+<label class="casilla"><input type="checkbox" name="areas" value="aeroespacial"> Aeronáutica, espacio y defensa</label>
+<label class="casilla"><input type="checkbox" name="areas" value="comercial"> Comercial y atención al público</label>
+<label class="casilla"><input type="checkbox" name="areas" value="comunicacion"> Comunicación, audiovisual y cultura</label>
+<label class="casilla"><input type="checkbox" name="areas" value="obras"> Construcción, obras y arquitectura</label>
+<label class="casilla"><input type="checkbox" name="areas" value="economia"> Economía, finanzas y estadística</label>
+<label class="casilla"><input type="checkbox" name="areas" value="tic"> Informática y telecomunicaciones</label>
+<label class="casilla"><input type="checkbox" name="areas" value="ingenieria"> Ingeniería industrial y energía</label>
+<label class="casilla"><input type="checkbox" name="areas" value="investigacion"> Investigación y laboratorio</label>
+<label class="casilla"><input type="checkbox" name="areas" value="juridico"> Jurídico</label>
+<label class="casilla"><input type="checkbox" name="areas" value="ambiente"> Medio ambiente, agro y pesca</label>
+<label class="casilla"><input type="checkbox" name="areas" value="oficios"> Oficios, operarios y mantenimiento</label>
+<label class="casilla"><input type="checkbox" name="areas" value="personas"> Recursos humanos, formación y PRL</label>
+<label class="casilla"><input type="checkbox" name="areas" value="sanidad"> Sanidad</label>
+<label class="casilla"><input type="checkbox" name="areas" value="seguridad"> Seguridad y emergencias</label>
+<label class="casilla"><input type="checkbox" name="areas" value="transporte"> Transporte, náutica y logística</label>
+</div></fieldset>
+<fieldset><legend>Becas</legend>
+<div class="opciones">
+<label class="casilla"><input type="radio" name="becas" value="no" checked> Sin becas</label>
+<label class="casilla"><input type="radio" name="becas" value="tambien"> También becas</label>
+<label class="casilla"><input type="radio" name="becas" value="solo"> Solo becas</label>
+</div></fieldset>
+<fieldset><legend>Comunidades autónomas</legend>
+<div class="opciones">
+<label class="casilla"><input type="checkbox" name="ccaa" value="01"> Andalucía</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="02"> Aragón</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="03"> Asturias</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="04"> Illes Balears</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="05"> Canarias</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="06"> Cantabria</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="07"> Castilla y León</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="08"> Castilla-La Mancha</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="09"> Cataluña</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="10"> Comunitat Valenciana</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="11"> Extremadura</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="12"> Galicia</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="13"> Comunidad de Madrid</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="14"> Región de Murcia</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="15"> Comunidad Foral de Navarra</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="16"> País Vasco</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="17"> La Rioja</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="18"> Ceuta</label>
+<label class="casilla"><input type="checkbox" name="ccaa" value="19"> Melilla</label>
+</div>
+<label class="casilla"><input type="checkbox" name="sin_ccaa" value="1" checked> Incluir también las ofertas y los procesos sin comunidad concreta</label></fieldset>
+<fieldset><legend>Ofertas en el extranjero</legend>
+<div class="opciones">
+<label class="casilla"><input type="radio" name="extranjero" value="no" checked> No incluirlas</label>
+<label class="casilla"><input type="radio" name="extranjero" value="tambien"> Incluirlas también</label>
+<label class="casilla"><input type="radio" name="extranjero" value="solo"> Solo las ofertas en el extranjero</label>
+</div>
+<p class="dato">Con «Solo las ofertas en el extranjero» no se tienen en cuenta las comunidades autónomas.</p></fieldset>
+<fieldset><legend>Organismos</legend>
+<p class="dato">Si no marca ninguno, recibirá avisos de todos, también de los que se incorporen al portal.</p>
+<details><summary>Grupo SEPI <span class="dato">(16)</span></summary>
+<div class="opciones">
+<label class="casilla"><input type="checkbox" name="organismos" value="sepi"> SEPI (matriz)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="tragsa"> Grupo Tragsa</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="efe"> Agencia EFE</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="correos"> Grupo Correos</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="navantia"> Navantia</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="enusa"> Enusa</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="rtve"> Corporación RTVE</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="enresa"> Enresa</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="etsa"> ETSA</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="cetarsa"> Cetarsa</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="cofivacasa"> Cofivacasa</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="zarzuela"> Hipódromo de la Zarzuela</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="mercasa"> Mercasa</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="hunosa"> Grupo Hunosa</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="sepides"> Sepides</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="mayasa"> Mayasa</label>
+</div></details>
+<details><summary>Otras empresas del Estado <span class="dato">(12)</span></summary>
+<div class="opciones">
+<label class="casilla"><input type="checkbox" name="organismos" value="enaire"> ENAIRE</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="aena"> Aena</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="puertos"> Puertos del Estado</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="apb"> Autoridad Portuaria de Barcelona</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="senasa"> SENASA</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="isdefe"> ISDEFE</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="fnmt"> FNMT-RCM</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="cesce"> CESCE</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="mercasturias"> Mercasturias</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="adif"> ADIF y ADIF Alta Velocidad</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="renfe"> Renfe</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="ineco"> Ineco</label>
+</div></details>
+<details><summary>Empresas públicas autonómicas <span class="dato">(10)</span></summary>
+<div class="opciones">
+<label class="casilla"><input type="checkbox" name="organismos" value="fgc"> FGC</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="fgv"> FGV (Ferrocarrils de la Generalitat Valenciana)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="gpex"> GPEX (Gestión Pública de Extremadura)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="gesplan"> GESPLAN</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="sarga"> SARGA</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="serpa"> SERPA</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="canal"> Canal de Isabel II</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="veiasa"> VEIASA (Verificaciones Industriales de Andalucía)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="ccma"> 3Cat (Corporació Catalana de Mitjans Audiovisuals)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="andalucia"> Junta de Andalucía (entidades instrumentales)</label>
+</div></details>
+<details><summary>Empresas públicas locales <span class="dato">(5)</span></summary>
+<div class="opciones">
+<label class="casilla"><input type="checkbox" name="organismos" value="tmb"> TMB (Transports Metropolitans de Barcelona)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="emt"> EMT Madrid</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="bsm"> BSM (Barcelona de Serveis Municipals)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="emasesa"> EMASESA (Aguas de Sevilla)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="emacsa"> EMACSA (Aguas de Córdoba)</label>
+</div></details>
+<details><summary>Fundaciones y centros de investigación <span class="dato">(28)</span></summary>
+<div class="opciones">
+<label class="casilla"><input type="checkbox" name="organismos" value="ciber"> CIBER (Centro de Investigación Biomédica en Red)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="idibell"> IDIBELL</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="idibaps"> FRCB-IDIBAPS</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="fisabio"> FISABIO</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="idival"> IDIVAL</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="idisna"> IdiSNA</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="idisba"> IdISBa (Institut d&#x27;Investigació Sanitària Illes Balears)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="ibsal"> IBSAL (FIBSAL)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="navarrabiomed"> Navarrabiomed (Fundación Miguel Servet)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="fundesalud"> FUNDESALUD</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="iisaragon"> IIS Aragón</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="lafe"> IIS La Fe</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="irb"> IRB Barcelona</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="ciqus"> CiQUS (USC)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="cimus"> CiMUS (USC)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="fisevi"> FISEVI</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="imib"> IMIB (FFIS)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="irycis"> IRYCIS</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="cnic"> CNIC (Centro Nacional de Investigaciones Cardiovasculares)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="idis"> IDIS (Instituto de Investigación Sanitaria de Santiago)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="galiciasur"> IIS Galicia Sur (Fundación Biomédica Galicia Sur)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="fibao"> FIBAO (Fundación para la Investigación Biosanitaria de Andalucía Oriental)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="imas12"> i+12 (FIBH12O)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="cesga"> CESGA (Centro de Supercomputación de Galicia)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="iisgm"> IiSGM (Instituto de Investigación Sanitaria Gregorio Marañón)</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="imdea-energia"> IMDEA Energía</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="ifapa"> IFAPA</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="furioja"> Fundación de la Universidad de La Rioja</label>
+</div></details>
+<details><summary>Universidades públicas <span class="dato">(13)</span></summary>
+<div class="opciones">
+<label class="casilla"><input type="checkbox" name="organismos" value="ua"> Universidad de Alicante</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="uhu"> Universidad de Huelva</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="uvigo"> Universidade de Vigo</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="usc"> Universidade de Santiago de Compostela</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="udc"> Universidade da Coruña</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="upf"> Universitat Pompeu Fabra</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="unirioja"> Universidad de La Rioja</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="uco"> Universidad de Córdoba</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="uji"> Universitat Jaume I</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="unileon"> Universidad de León</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="uv"> Universitat de València</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="udl"> Universitat de Lleida</label>
+<label class="casilla"><input type="checkbox" name="organismos" value="ull"> Universidad de La Laguna</label>
+</div></details>
+<label class="casilla"><input type="checkbox" name="comunicados" value="1"> Recibir también los comunicados de los procesos selectivos de los organismos elegidos</label></fieldset>
+<fieldset><legend>Teletrabajo</legend>
+<label class="casilla"><input type="checkbox" name="teletrabajo" value="1"> Solo las ofertas cuya ficha menciona el teletrabajo</label></fieldset>
+<div class="cf-turnstile" data-sitekey="0x4AAAAAAF6Noi-MumS41taC" data-language="es"></div>
+<noscript><p class="nota">El formulario necesita JavaScript para la comprobación contra el envío automatizado. Sin él, puede usar los avisos por RSS.</p></noscript>
+<p>Le enviaremos un enlace para confirmar el aviso: sin confirmar no se activa. Para añadir otro aviso, vuelva a rellenar el formulario con el mismo correo (hasta 10). Cada correo incluye un enlace para darse de baja, que borra su dirección y todos sus avisos. Más información en <a href="../acerca/#avisos-correo">Datos personales</a>.</p>
+<p><button type="submit" class="boton">Crear el aviso</button></p>
+</form>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<h2 id="rss">Por RSS</h2>
+<p>RSS es un formato abierto para seguir las novedades de una web: un lector de RSS consulta las listas elegidas y reúne en un solo lugar lo que se va publicando. No requiere registro ni datos personales.</p>
+<ol>
+<li>Instale un lector de RSS, como Feedly o Inoreader, o la aplicación NetNewsWire en Mac y iPhone.</li>
+<li>Elija una de las listas que figuran más abajo y copie su enlace.</li>
+<li>Pegue el enlace en el lector, en la opción «Añadir fuente» o «Suscribirse».</li>
+</ol>
+<p>Las webs oficiales se consultan de lunes a viernes a las 9:07, 13:07 y 17:07, y sábados y domingos a las 12:07 (<a href="../datos/#actualizacion">horario detallado</a>). Cada lista incluye lo siguiente:</p>
+<ul>
+<li>«Todas las novedades» y las listas por organismo incluyen las ofertas y los anuncios de procesos.</li>
+<li>Las listas por comunidad autónoma, por área, de teletrabajo y por entidad incluyen solo ofertas.</li>
+<li>Las áreas se asignan de forma automática a partir del título y de la ficha, por lo que pueden contener errores. Una oferta puede figurar en más de un área.</li>
+<li>Las becas solo figuran en «Becas», no en las demás listas. Las ofertas en el extranjero tienen su lista en «Por comunidad», «Extranjero».</li>
+<li>«Ofertas que mencionan el teletrabajo» incluye las ofertas cuya ficha lo menciona. Las ofertas sin texto en la ficha no pueden comprobarse.</li>
+<li>Cada oferta aparece cuando este portal la detecta y de nuevo si cambia el plazo o el número de plazas, o si se reabre o se vuelve a publicar. Las ofertas que ya se han cerrado dejan de aparecer.</li>
+<li>Algunos organismos publican ofertas de varias entidades: bajo su nombre puede seguirse una sola de ellas.</li>
+<li>En <a href="../anuncios/">Procesos en marcha</a>, cada proceso dispone además de su propia lista.</li>
+</ul>
+<h3>Listas generales</h3>
+<ul class="listas"><li><a href="../feed.xml">Todas las novedades</a><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Todas las novedades</span></button></li><li><a href="../feeds/anuncios.xml">Solo anuncios de procesos</a><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo anuncios de procesos</span></button></li><li><a href="../feeds/teletrabajo.xml">Ofertas que mencionan el teletrabajo</a><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Ofertas que mencionan el teletrabajo</span></button></li><li><a href="../feeds/becas.xml">Becas</a><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Becas</span></button></li></ul>
+<h3>Otras listas</h3>
+<form id="buscar-listas" class="buscador" role="search" aria-label="Buscar listas" hidden>
+<label for="q-listas" class="sr-only">Buscar una comunidad autónoma, área, organismo o entidad</label>
+<input id="q-listas" type="search" autocomplete="off" placeholder="Comunidad, área, organismo o entidad">
+</form>
+<p id="estado-listas" role="status"></p>
+<details class="grupo-listas"><summary>Por comunidad <span class="dato">(23)</span></summary>
+<table class="tabla-listas"><caption class="sr-only">Por comunidad</caption>
+<thead><tr><th scope="col">Lista</th><th scope="col">Enlace</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../feeds/comunidad-andalucia.xml">Andalucía</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Andalucía</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-aragon.xml">Aragón</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Aragón</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-asturias.xml">Asturias</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Asturias</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-canarias.xml">Canarias</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Canarias</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-cantabria.xml">Cantabria</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Cantabria</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-castilla-y-leon.xml">Castilla y León</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Castilla y León</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-castilla-la-mancha.xml">Castilla-La Mancha</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Castilla-La Mancha</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-cataluna.xml">Cataluña</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Cataluña</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-ceuta.xml">Ceuta</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Ceuta</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-comunidad-foral-de-navarra.xml">Comunidad Foral de Navarra</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Comunidad Foral de Navarra</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-comunidad-de-madrid.xml">Comunidad de Madrid</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Comunidad de Madrid</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-comunitat-valenciana.xml">Comunitat Valenciana</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Comunitat Valenciana</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-extremadura.xml">Extremadura</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Extremadura</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-galicia.xml">Galicia</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Galicia</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-illes-balears.xml">Illes Balears</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Illes Balears</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-la-rioja.xml">La Rioja</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de La Rioja</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-melilla.xml">Melilla</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Melilla</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-pais-vasco.xml">País Vasco</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de País Vasco</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-region-de-murcia.xml">Región de Murcia</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Región de Murcia</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-ambito-nacional.xml">Ámbito nacional</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Ámbito nacional</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-varias-comunidades.xml">Varias comunidades</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Varias comunidades</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-extranjero.xml">Extranjero</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Extranjero</span></button></td></tr><tr><th scope="row"><a href="../feeds/comunidad-sin-ubicacion.xml">Sin ubicación</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Sin ubicación</span></button></td></tr></tbody></table></details>
+<details class="grupo-listas"><summary>Por área <span class="dato">(16)</span></summary>
+<table class="tabla-listas"><caption class="sr-only">Por área</caption>
+<thead><tr><th scope="col">Lista</th><th scope="col">Enlace</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../feeds/area-admin.xml">Administración y gestión</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Administración y gestión</span></button></td></tr><tr><th scope="row"><a href="../feeds/area-aeroespacial.xml">Aeronáutica, espacio y defensa</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Aeronáutica, espacio y defensa</span></button></td></tr><tr><th scope="row"><a href="../feeds/area-comercial.xml">Comercial y atención al público</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Comercial y atención al público</span></button></td></tr><tr><th scope="row"><a href="../feeds/area-comunicacion.xml">Comunicación, audiovisual y cultura</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Comunicación, audiovisual y cultura</span></button></td></tr><tr><th scope="row"><a href="../feeds/area-obras.xml">Construcción, obras y arquitectura</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Construcción, obras y arquitectura</span></button></td></tr><tr><th scope="row"><a href="../feeds/area-economia.xml">Economía, finanzas y estadística</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Economía, finanzas y estadística</span></button></td></tr><tr><th scope="row"><a href="../feeds/area-tic.xml">Informática y telecomunicaciones</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Informática y telecomunicaciones</span></button></td></tr><tr><th scope="row"><a href="../feeds/area-ingenieria.xml">Ingeniería industrial y energía</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Ingeniería industrial y energía</span></button></td></tr><tr><th scope="row"><a href="../feeds/area-investigacion.xml">Investigación y laboratorio</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Investigación y laboratorio</span></button></td></tr><tr><th scope="row"><a href="../feeds/area-juridico.xml">Jurídico</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Jurídico</span></button></td></tr><tr><th scope="row"><a href="../feeds/area-ambiente.xml">Medio ambiente, agro y pesca</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Medio ambiente, agro y pesca</span></button></td></tr><tr><th scope="row"><a href="../feeds/area-oficios.xml">Oficios, operarios y mantenimiento</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Oficios, operarios y mantenimiento</span></button></td></tr><tr><th scope="row"><a href="../feeds/area-personas.xml">Recursos humanos, formación y PRL</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Recursos humanos, formación y PRL</span></button></td></tr><tr><th scope="row"><a href="../feeds/area-sanidad.xml">Sanidad</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Sanidad</span></button></td></tr><tr><th scope="row"><a href="../feeds/area-seguridad.xml">Seguridad y emergencias</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Seguridad y emergencias</span></button></td></tr><tr><th scope="row"><a href="../feeds/area-transporte.xml">Transporte, náutica y logística</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Transporte, náutica y logística</span></button></td></tr></tbody></table></details>
+<details class="grupo-listas"><summary>Por organismo <span class="dato">(84)</span></summary>
+<table class="tabla-listas"><caption>Grupo SEPI</caption>
+<thead><tr><th scope="col">Lista</th><th scope="col">Enlace</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../feeds/organismo-sepi.xml">SEPI (matriz)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de SEPI (matriz)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-efe.xml">Agencia EFE</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Agencia EFE</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-cetarsa.xml">Cetarsa</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Cetarsa</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-cofivacasa.xml">Cofivacasa</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Cofivacasa</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-rtve.xml">Corporación RTVE</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Corporación RTVE</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-enresa.xml">Enresa</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Enresa</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-enusa.xml">Enusa</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Enusa</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-etsa.xml">ETSA</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de ETSA</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-correos.xml">Grupo Correos</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Grupo Correos</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-hunosa.xml">Grupo Hunosa</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Grupo Hunosa</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-tragsa.xml">Grupo Tragsa</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Grupo Tragsa</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-tragsa.xml">Solo Tragsa</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Tragsa</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-tragsatec.xml">Solo Tragsatec</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Tragsatec</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-zarzuela.xml">Hipódromo de la Zarzuela</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Hipódromo de la Zarzuela</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-mayasa.xml">Mayasa</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Mayasa</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-mercasa.xml">Mercasa</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Mercasa</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-navantia.xml">Navantia</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Navantia</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-sepides.xml">Sepides</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Sepides</span></button></td></tr></tbody></table>
+<table class="tabla-listas"><caption>Otras empresas del Estado</caption>
+<thead><tr><th scope="col">Lista</th><th scope="col">Enlace</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../feeds/organismo-adif.xml">ADIF y ADIF Alta Velocidad</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de ADIF y ADIF Alta Velocidad</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-aena.xml">Aena</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Aena</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-apb.xml">Autoridad Portuaria de Barcelona</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Autoridad Portuaria de Barcelona</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-cesce.xml">CESCE</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de CESCE</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-enaire.xml">ENAIRE</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de ENAIRE</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-fnmt.xml">FNMT-RCM</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de FNMT-RCM</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-ineco.xml">Ineco</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Ineco</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-isdefe.xml">ISDEFE</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de ISDEFE</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-mercasturias.xml">Mercasturias</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Mercasturias</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-puertos.xml">Puertos del Estado</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Puertos del Estado</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-renfe.xml">Renfe</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Renfe</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-renfe-ingenieria-y-mantenimiento.xml">Solo Renfe Ingeniería y Mantenimiento</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Renfe Ingeniería y Mantenimiento</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-renfe-operadora.xml">Solo Renfe Operadora</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Renfe Operadora</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-renfe-viajeros.xml">Solo Renfe Viajeros</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Renfe Viajeros</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-senasa.xml">SENASA</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de SENASA</span></button></td></tr></tbody></table>
+<table class="tabla-listas"><caption>Empresas públicas autonómicas</caption>
+<thead><tr><th scope="col">Lista</th><th scope="col">Enlace</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../feeds/organismo-ccma.xml">3Cat (Corporació Catalana de Mitjans Audiovisuals)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de 3Cat (Corporació Catalana de Mitjans Audiovisuals)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-canal.xml">Canal de Isabel II</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Canal de Isabel II</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-fgc.xml">FGC</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de FGC</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-fgv.xml">FGV (Ferrocarrils de la Generalitat Valenciana)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de FGV (Ferrocarrils de la Generalitat Valenciana)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-gesplan.xml">GESPLAN</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de GESPLAN</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-gpex.xml">GPEX (Gestión Pública de Extremadura)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de GPEX (Gestión Pública de Extremadura)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-andalucia.xml">Junta de Andalucía (entidades instrumentales)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Junta de Andalucía (entidades instrumentales)</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-agencia-andaluza-de-instituciones-culturales.xml">Solo Agencia Andaluza de Instituciones Culturales</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Agencia Andaluza de Instituciones Culturales</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-agencia-publica-andaluza-de-educacion.xml">Solo Agencia Pública Andaluza de Educación</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Agencia Pública Andaluza de Educación</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-agencia-publica-empresarial-de-la-radio-y-television-de-andalucia.xml">Solo Agencia Pública Empresarial de la Radio y Televisión de Andalucía</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Agencia Pública Empresarial de la Radio y Televisión de Andalucía</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-agencia-de-emergencias-de-andalucia.xml">Solo Agencia de Emergencias de Andalucía</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Agencia de Emergencias de Andalucía</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-agencia-de-medio-ambiente-y-agua-de-andalucia-m-p.xml">Solo Agencia de Medio Ambiente y Agua de Andalucía, M.P.</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Agencia de Medio Ambiente y Agua de Andalucía, M.P.</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-agencia-de-servicios-sociales-y-dependencia-de-andalucia.xml">Solo Agencia de Servicios Sociales y Dependencia de Andalucía</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Agencia de Servicios Sociales y Dependencia de Andalucía</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-agencia-de-vivienda-y-rehabilitacion-de-andalucia.xml">Solo Agencia de Vivienda y Rehabilitación de Andalucía</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Agencia de Vivienda y Rehabilitación de Andalucía</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-canal-sur-radio-y-television-s-a.xml">Solo Canal Sur Radio y Televisión, S.A.</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Canal Sur Radio y Televisión, S.A.</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-consorcio-de-transporte-metropolitano-del-area-de-cordoba.xml">Solo Consorcio de Transporte Metropolitano del Área de Córdoba</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Consorcio de Transporte Metropolitano del Área de Córdoba</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-escuela-andaluza-de-salud-publica-s-a.xml">Solo Escuela Andaluza de Salud Pública, S.A.</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Escuela Andaluza de Salud Pública, S.A.</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-fundacion-publica-andaluza-parque-tecnologico-de-ciencias-de-la-salud-de-granada.xml">Solo Fundación Pública Andaluza Parque Tecnológico de Ciencias de la Salud de Granada</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Fundación Pública Andaluza Parque Tecnológico de Ciencias de la Salud de Granada</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-fundacion-publica-andaluza-progreso-y-salud-m-p.xml">Solo Fundación Pública Andaluza Progreso y Salud, M.P.</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Fundación Pública Andaluza Progreso y Salud, M.P.</span></button></td></tr><tr class="sublista"><th scope="row"><a href="../feeds/empresa-sociedad-andaluza-para-el-desarrollo-de-las-telecomunicaciones-s-a-m-p-sandetel.xml">Solo Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A.M.P. (SANDETEL)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Solo Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A.M.P. (SANDETEL)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-sarga.xml">SARGA</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de SARGA</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-serpa.xml">SERPA</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de SERPA</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-veiasa.xml">VEIASA (Verificaciones Industriales de Andalucía)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de VEIASA (Verificaciones Industriales de Andalucía)</span></button></td></tr></tbody></table>
+<table class="tabla-listas"><caption>Empresas públicas locales</caption>
+<thead><tr><th scope="col">Lista</th><th scope="col">Enlace</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../feeds/organismo-bsm.xml">BSM (Barcelona de Serveis Municipals)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de BSM (Barcelona de Serveis Municipals)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-emacsa.xml">EMACSA (Aguas de Córdoba)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de EMACSA (Aguas de Córdoba)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-emasesa.xml">EMASESA (Aguas de Sevilla)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de EMASESA (Aguas de Sevilla)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-emt.xml">EMT Madrid</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de EMT Madrid</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-tmb.xml">TMB (Transports Metropolitans de Barcelona)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de TMB (Transports Metropolitans de Barcelona)</span></button></td></tr></tbody></table>
+<table class="tabla-listas"><caption>Fundaciones y centros de investigación</caption>
+<thead><tr><th scope="col">Lista</th><th scope="col">Enlace</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../feeds/organismo-cesga.xml">CESGA (Centro de Supercomputación de Galicia)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de CESGA (Centro de Supercomputación de Galicia)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-ciber.xml">CIBER (Centro de Investigación Biomédica en Red)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de CIBER (Centro de Investigación Biomédica en Red)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-cimus.xml">CiMUS (USC)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de CiMUS (USC)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-ciqus.xml">CiQUS (USC)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de CiQUS (USC)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-cnic.xml">CNIC (Centro Nacional de Investigaciones Cardiovasculares)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de CNIC (Centro Nacional de Investigaciones Cardiovasculares)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-fibao.xml">FIBAO (Fundación para la Investigación Biosanitaria de Andalucía Oriental)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de FIBAO (Fundación para la Investigación Biosanitaria de Andalucía Oriental)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-fisabio.xml">FISABIO</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de FISABIO</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-fisevi.xml">FISEVI</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de FISEVI</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-idibaps.xml">FRCB-IDIBAPS</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de FRCB-IDIBAPS</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-furioja.xml">Fundación de la Universidad de La Rioja</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Fundación de la Universidad de La Rioja</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-fundesalud.xml">FUNDESALUD</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de FUNDESALUD</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-imas12.xml">i+12 (FIBH12O)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de i+12 (FIBH12O)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-ibsal.xml">IBSAL (FIBSAL)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de IBSAL (FIBSAL)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-idibell.xml">IDIBELL</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de IDIBELL</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-idis.xml">IDIS (Instituto de Investigación Sanitaria de Santiago)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de IDIS (Instituto de Investigación Sanitaria de Santiago)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-idisba.xml">IdISBa (Institut d&#x27;Investigació Sanitària Illes Balears)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de IdISBa (Institut d&#x27;Investigació Sanitària Illes Balears)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-idisna.xml">IdiSNA</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de IdiSNA</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-idival.xml">IDIVAL</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de IDIVAL</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-ifapa.xml">IFAPA</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de IFAPA</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-iisaragon.xml">IIS Aragón</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de IIS Aragón</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-galiciasur.xml">IIS Galicia Sur (Fundación Biomédica Galicia Sur)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de IIS Galicia Sur (Fundación Biomédica Galicia Sur)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-lafe.xml">IIS La Fe</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de IIS La Fe</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-iisgm.xml">IiSGM (Instituto de Investigación Sanitaria Gregorio Marañón)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de IiSGM (Instituto de Investigación Sanitaria Gregorio Marañón)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-imdea-energia.xml">IMDEA Energía</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de IMDEA Energía</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-imib.xml">IMIB (FFIS)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de IMIB (FFIS)</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-irb.xml">IRB Barcelona</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de IRB Barcelona</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-irycis.xml">IRYCIS</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de IRYCIS</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-navarrabiomed.xml">Navarrabiomed (Fundación Miguel Servet)</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Navarrabiomed (Fundación Miguel Servet)</span></button></td></tr></tbody></table>
+<table class="tabla-listas"><caption>Universidades públicas</caption>
+<thead><tr><th scope="col">Lista</th><th scope="col">Enlace</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../feeds/organismo-ua.xml">Universidad de Alicante</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Universidad de Alicante</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-uco.xml">Universidad de Córdoba</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Universidad de Córdoba</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-uhu.xml">Universidad de Huelva</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Universidad de Huelva</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-ull.xml">Universidad de La Laguna</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Universidad de La Laguna</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-unirioja.xml">Universidad de La Rioja</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Universidad de La Rioja</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-unileon.xml">Universidad de León</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Universidad de León</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-udc.xml">Universidade da Coruña</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Universidade da Coruña</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-usc.xml">Universidade de Santiago de Compostela</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Universidade de Santiago de Compostela</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-uvigo.xml">Universidade de Vigo</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Universidade de Vigo</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-udl.xml">Universitat de Lleida</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Universitat de Lleida</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-uv.xml">Universitat de València</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Universitat de València</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-uji.xml">Universitat Jaume I</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Universitat Jaume I</span></button></td></tr><tr><th scope="row"><a href="../feeds/organismo-upf.xml">Universitat Pompeu Fabra</a></th><td><button type="button" class="copiar" hidden>Copiar<span class="sr-only"> el enlace de Universitat Pompeu Fabra</span></button></td></tr></tbody></table></details>
+<p id="estado-copia" class="sr-only" role="status"></p>
+<h2>Reutilización de los datos</h2>
+<p>Los datos también están disponibles en formato JSON, sin clave de acceso. La descripción de los ficheros y algunos ejemplos de uso figuran en <a href="../datos/">Datos abiertos</a>.</p>
+<script src="../assets/listas.js" defer></script>
+</main>
+<footer class="sitio"><div class="ancho">
+<p class="subir"><a href="#arriba">Volver arriba</a></p>
+<nav class="pie" aria-label="Pie de página"><ul class="pie-destacados"><li><a href="../anuncios/">Procesos en marcha</a></li><li><a href="../historico/">Histórico</a></li></ul><ul class="pie-portal"><li><a href="../acerca/">Acerca de</a></li><li><a href="../datos/">Datos abiertos</a></li><li><a href="../accesibilidad/">Accesibilidad</a></li><li><a href="../acerca/#quien">Aviso legal y privacidad</a></li><li><a href="../acerca/#contacto">Contacto</a></li></ul></nav>
+<p>Portal independiente y no oficial, sin vinculación con la Administración ni con los organismos citados.</p>
+<p>Última consulta: 19 de diciembre de 2026 a las 12:16.</p>
+</div></footer>
+<a class="subir-flotante" id="subir-flotante" href="#arriba" hidden><span aria-hidden="true">↑</span> Arriba</a>
+<dialog id="ajustes" class="ajustes" aria-labelledby="ajustes-titulo">
+<div class="aj-cab"><h2 id="ajustes-titulo">Apariencia</h2>
+<button type="button" id="ajustes-cerrar">Cerrar</button></div>
+<div class="aj-cuerpo">
+<fieldset><legend>Tema</legend>
+<div class="opciones"><div class="opcion"><input type="radio" id="tema-auto" name="tema" value="auto"><label for="tema-auto">Automático</label></div><div class="opcion"><input type="radio" id="tema-light" name="tema" value="light"><label for="tema-light">Claro</label></div><div class="opcion"><input type="radio" id="tema-sepia" name="tema" value="sepia"><label for="tema-sepia">Sepia</label></div><div class="opcion"><input type="radio" id="tema-dark" name="tema" value="dark"><label for="tema-dark">Oscuro</label></div><div class="opcion"><input type="radio" id="tema-contrast" name="tema" value="contrast"><label for="tema-contrast">Contraste alto</label></div><div class="opcion"><input type="radio" id="tema-custom" name="tema" value="custom"><label for="tema-custom">Personalizado</label></div></div>
+<p class="aj-nota">La opción Automático aplica el tema configurado en su dispositivo.</p>
+<div class="colores" id="colores" hidden>
+<div class="color-fila"><input type="color" id="color-fondo" value="#000000"><label for="color-fondo">Fondo</label></div><div class="color-fila"><input type="color" id="color-texto" value="#000000"><label for="color-texto">Texto</label><output id="contraste-texto" for="color-texto"></output></div><div class="color-fila"><input type="color" id="color-enlaces" value="#000000"><label for="color-enlaces">Enlaces</label><output id="contraste-enlaces" for="color-enlaces"></output></div><div class="color-fila"><input type="color" id="color-titulos" value="#000000"><label for="color-titulos">Títulos</label><output id="contraste-titulos" for="color-titulos"></output></div>
+<p class="aj-nota">Seleccione cuatro colores; el resto se calcula de forma automática. Se indica si alguno no alcanza un contraste de 4,5:1 con el fondo.</p>
+</div></fieldset>
+<fieldset><legend>Letra</legend>
+<div class="opciones"><div class="opcion"><input type="radio" id="fuente-sans" name="fuente" value="sans"><label for="fuente-sans">Sans</label></div><div class="opcion"><input type="radio" id="fuente-serif" name="fuente" value="serif"><label for="fuente-serif">Serif</label></div><div class="opcion"><input type="radio" id="fuente-dyslexic" name="fuente" value="dyslexic"><label for="fuente-dyslexic">Dislexia</label></div></div>
+</fieldset>
+<fieldset><legend>Tamaño de letra</legend>
+<div class="paso"><button type="button" id="fs-menos" aria-label="A menos: reducir el tamaño de letra">A−</button>
+<output id="fs-val" for="fs-menos fs-mas"></output>
+<button type="button" id="fs-mas" aria-label="A más: aumentar el tamaño de letra">A+</button></div>
+<p class="aj-nota">Porcentaje sobre el tamaño de letra configurado en su navegador.</p>
+</fieldset>
+<fieldset><legend>Ancho del contenido</legend>
+<div class="paso"><button type="button" id="ancho-menos" aria-label="Reducir el ancho del contenido">−</button>
+<output id="ancho-val" for="ancho-menos ancho-mas"></output>
+<button type="button" id="ancho-mas" aria-label="Aumentar el ancho del contenido">+</button></div>
+</fieldset>
+<fieldset><legend>Ayudas de lectura</legend>
+<label class="casilla-ajuste"><input type="checkbox" name="extra" value="just"><span>Justificar el texto</span></label>
+<label class="casilla-ajuste"><input type="checkbox" name="extra" value="bionic"><span>Negrita en el inicio de cada palabra<span>Algunos lectores de pantalla pueden leer peor el texto con esta opción.</span></span></label>
+<label class="casilla-ajuste"><input type="checkbox" name="extra" value="focus"><span>Foco: atenuar las ofertas que no se están leyendo<span>Las ofertas atenuadas tienen menos contraste de forma intencionada.</span></span></label>
+</fieldset>
+<p class="aj-nota">Sus ajustes se guardan únicamente en este navegador y no se envían a ningún servidor.</p>
+<p class="aj-nota"><a href="../accesibilidad/">Accesibilidad del portal</a></p>
+</div>
+<div class="aj-pie"><button type="button" id="ajustes-reset">Restablecer apariencia</button></div>
+</dialog>
+<script src="../assets/guardadas.js" defer></script>
+<script src="../assets/filtros.js" defer></script>
+<script src="../assets/subir.js" defer></script>
+<script src="../assets/ajustes.js" defer></script>
+<script src="../assets/compartir.js" defer></script>
+</body>
+</html>
