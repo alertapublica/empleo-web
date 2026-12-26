@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alertapublica.es/sitemap.xml

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'self'">
+<title>Datos abiertos · Empleo Público Abierto</title>
+<meta name="description" content="Ofertas y procesos de los organismos incluidos en este portal, en ficheros JSON abiertos con licencia CC BY 4.0">
+<link rel="canonical" href="https://alertapublica.es/datos/">
+<meta property="og:url" content="https://alertapublica.es/datos/">
+<meta property="og:image" content="https://alertapublica.es/assets/tarjeta.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Empleo Público Abierto">
+<meta property="og:title" content="Datos abiertos">
+<meta property="og:description" content="Ofertas y procesos de los organismos incluidos en este portal, en ficheros JSON abiertos con licencia CC BY 4.0">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Empleo Público Abierto">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/estilos.css">
+<script src="../assets/tema.js"></script>
+<link rel="icon" href="../assets/icono.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/icono-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="../assets/icono-180.png">
+<link rel="alternate" type="application/rss+xml" title="Todas las novedades" href="../feed.xml">
+</head>
+<body id="arriba">
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<header class="sitio">
+<div class="ancho cab">
+<a class="marca" href="../"><img src="../assets/icono.svg" alt="" width="28" height="28"><span class="marca-texto">Empleo Público Abierto</span></a>
+<div class="cab-acciones">
+<button type="button" id="btn-aa" class="btn-cab" aria-haspopup="dialog" hidden><span class="aa" aria-hidden="true">Aa</span> <span class="aa-texto">Apariencia</span></button>
+<button type="button" id="btn-menu" class="btn-cab" hidden aria-expanded="false" aria-controls="nav-principal">Menú</button>
+</div>
+<nav id="nav-principal" class="principal" aria-label="Principal"><ul><li><a href="../">Ofertas</a></li><li><a href="../investigacion/">Investigación</a></li><li><a href="../becas/">Becas</a></li><li><a href="../organismos/">Organismos</a></li><li><a href="../avisos/">Avisos</a></li></ul></nav>
+</div></header>
+<main id="contenido" class="ancho" tabindex="-1">
+<h1>Datos abiertos</h1>
+<p>Toda la información de este portal está disponible en ficheros JSON para su reutilización en webs, aplicaciones o análisis. No se requiere clave ni registro, y los ficheros pueden leerse desde cualquier web (CORS abierto). Se generan de nuevo tras cada lectura de las webs oficiales (ver <a href="#actualizacion">Actualización</a>).</p>
+<nav class="indice-datos" aria-label="En esta página"><ul><li><a href="#ficheros">Ficheros</a></li><li><a href="#actualizacion">Actualización</a></li><li><a href="#ejemplos">Ejemplos</a></li><li><a href="#campos">Campos</a>: <ul><li><a href="#formato">Formato común</a></li><li><a href="#ofertas">Ofertas</a></li><li><a href="#procesos">Procesos</a></li><li><a href="#novedades">Novedades</a></li><li><a href="#listas">Listas</a></li></ul></li><li><a href="#uso-responsable">Uso responsable</a></li><li><a href="#licencia">Licencia</a></li></ul></nav>
+<h2 id="ficheros">Ficheros</h2>
+<ul class="ficheros" role="list"><li><h3><a href="../api/ofertas.json">ofertas.json</a></h3><p>Todas las ofertas, abiertas y cerradas, también las becas (<code>tipo_contrato</code> <code>beca</code>) y las ofertas en el extranjero (<code>comunidad</code> <code>Extranjero</code>).</p><p class="dato">2361 ofertas, 727 abiertas<br>3,1 MB · 202 KB comprimido</p><p class="campos-de"><a href="#ofertas">Campos<span class="sr-only"> de ofertas.json</span></a></p></li><li><h3><a href="../api/procesos.json">procesos.json</a></h3><p>Todos los procesos selectivos, en marcha y terminados, con sus comunicados por fases.</p><p class="dato">257 procesos, 116 en marcha<br>536 KB · 57 KB comprimido</p><p class="campos-de"><a href="#procesos">Campos<span class="sr-only"> de procesos.json</span></a></p></li><li><h3><a href="../api/novedades.json">novedades.json</a></h3><p>Las ofertas y los comunicados nuevos de los últimos 14 días. Es el fichero más adecuado para crear avisos propios.</p><p class="dato">550 novedades<br>347 KB · 38 KB comprimido</p><p class="campos-de"><a href="#novedades">Campos<span class="sr-only"> de novedades.json</span></a></p></li><li><h3><a href="../api/listas.json">listas.json</a></h3><p>El nombre de cada clave que usan los demás ficheros: comunidades autónomas, provincias, municipios, organismos, áreas, tipos de contrato…</p><p class="dato">13 listas<br>26 KB · 6 KB comprimido</p><p class="campos-de"><a href="#listas">Campos<span class="sr-only"> de listas.json</span></a></p></li></ul>
+<p>Registros y tamaños de la publicación del 26 de diciembre de 2026 a las 12:17. El tamaño comprimido es aproximado (gzip): es lo que se descarga cuando se pide el fichero comprimido, como hacen los navegadores y <code>curl</code> con la opción <code>--compressed</code>.</p>
+<p>Las <a href="../avisos/">listas RSS de avisos</a> también pueden reutilizarse.</p>
+<h2 id="actualizacion">Actualización</h2>
+<p>Las webs oficiales se leen según este horario (hora peninsular). Cada lectura comienza a los 7 o a los 37 minutos de la hora y, al terminar, unos 15 minutos después, se publican de nuevo todos los ficheros. El campo <code>generado</code> indica el momento de la última publicación.</p>
+<dl class="ficha horario"><dt>De lunes a viernes</dt><dd>Tres veces: a las 9:07, 13:07 y 17:07</dd><dt>Sábados y domingos</dt><dd>Una vez: a las 12:07</dd></dl>
+<h2 id="ejemplos">Ejemplos</h2>
+<p>En macOS (15 o posterior) y en muchas distribuciones de Linux, <code>curl</code> y <code>jq</code> vienen instalados; si falta <code>jq</code>, puede instalarse con el gestor de paquetes. En Windows, PowerShell no necesita nada más.</p>
+<h3>Ofertas abiertas en Andalucía</h3>
+<p>Con el código del INE de la comunidad autónoma (<code>01</code>), y su título, empresa, fin del plazo y enlace:</p>
+<div class="ejemplo"><div class="ejemplo-bloque" data-sistema="unix"><p class="sistema">macOS y Linux (Terminal)</p><pre><code>curl -s --compressed https://alertapublica.es/api/ofertas.json | jq '.ofertas[] | select(.estado == "abierta" and .ccaa == "01") | {titulo, empresa, plazo_fin, url}'</code></pre></div><div class="ejemplo-bloque" data-sistema="windows"><p class="sistema">Windows (PowerShell)</p><pre><code>(Invoke-RestMethod https://alertapublica.es/api/ofertas.json).ofertas |
+  Where-Object { $_.estado -eq "abierta" -and $_.ccaa -eq "01" } |
+  Select-Object titulo, empresa, plazo_fin, url</code></pre></div><div class="ejemplo-bloque" data-sistema="js"><p class="sistema">JavaScript (navegador)</p><pre><code>const datos = await (await fetch("https://alertapublica.es/api/ofertas.json")).json();
+const abiertas = datos.ofertas.filter(o =&gt; o.estado === "abierta" &amp;&amp; o.ccaa === "01");</code></pre></div></div>
+<h3>Procesos selectivos con inscripción abierta</h3>
+<p>Con su nombre, organismo, fin del plazo y enlace de inscripción:</p>
+<div class="ejemplo"><div class="ejemplo-bloque" data-sistema="unix"><p class="sistema">macOS y Linux (Terminal)</p><pre><code>curl -s --compressed https://alertapublica.es/api/procesos.json | jq '.procesos[] | select(.estado == "abierto") | {nombre, organismo, plazo_fin, url_inscripcion}'</code></pre></div><div class="ejemplo-bloque" data-sistema="windows"><p class="sistema">Windows (PowerShell)</p><pre><code>(Invoke-RestMethod https://alertapublica.es/api/procesos.json).procesos |
+  Where-Object { $_.estado -eq "abierto" } |
+  Select-Object nombre, organismo, plazo_fin, url_inscripcion</code></pre></div><div class="ejemplo-bloque" data-sistema="js"><p class="sistema">JavaScript (navegador)</p><pre><code>const datos = await (await fetch("https://alertapublica.es/api/procesos.json")).json();
+const abiertos = datos.procesos.filter(p =&gt; p.estado === "abierto");</code></pre></div></div>
+<h3>Novedades de ofertas en Galicia</h3>
+<p>Con el código del INE <code>12</code>, y su título y su enlace:</p>
+<div class="ejemplo"><div class="ejemplo-bloque" data-sistema="unix"><p class="sistema">macOS y Linux (Terminal)</p><pre><code>curl -s --compressed https://alertapublica.es/api/novedades.json | jq '.novedades[] | select(.tipo == "oferta" and .ccaa == "12") | {titulo, url}'</code></pre></div><div class="ejemplo-bloque" data-sistema="windows"><p class="sistema">Windows (PowerShell)</p><pre><code>(Invoke-RestMethod https://alertapublica.es/api/novedades.json).novedades |
+  Where-Object { $_.tipo -eq "oferta" -and $_.ccaa -eq "12" } |
+  Select-Object titulo, url</code></pre></div><div class="ejemplo-bloque" data-sistema="js"><p class="sistema">JavaScript (navegador)</p><pre><code>const datos = await (await fetch("https://alertapublica.es/api/novedades.json")).json();
+const galicia = datos.novedades.filter(n =&gt; n.tipo === "oferta" &amp;&amp; n.ccaa === "12");</code></pre></div></div>
+<p id="estado-copia" class="sr-only" role="status"></p>
+<h2 id="campos">Campos de cada fichero</h2>
+<form id="buscar-campos" class="buscador" role="search" aria-label="Buscar campos" hidden>
+<label for="q-campos" class="sr-only">Buscar un campo por nombre o descripción</label>
+<input id="q-campos" type="search" autocomplete="off" placeholder="Campo o descripción (p. ej., plazo)">
+</form>
+<p id="estado-campos" role="status"></p>
+<section class="campos-fichero" aria-labelledby="formato">
+<h3 id="formato">Formato común</h3>
+<p>Todos los ficheros comienzan con estos campos:</p>
+<table class="campos"><caption class="sr-only">Campos comunes a todos los ficheros</caption>
+<thead><tr><th scope="col">Campo</th><th scope="col">Descripción</th></tr></thead>
+<tbody><tr><th scope="row"><code>version</code></th><td>Versión del formato (actualmente, 1). Dentro de una versión solo se añaden campos; renombrar o quitar uno obliga a cambiarla.</td></tr><tr><th scope="row"><code>licencia</code></th><td>Licencia de reutilización.</td></tr><tr><th scope="row"><code>documentacion</code></th><td>Enlace a esta página.</td></tr><tr><th scope="row"><code>generado</code></th><td>Momento de generación del fichero (ISO 8601).</td></tr></tbody></table>
+<p>Un dato que la fuente no facilita vale <code>null</code>. Los textos de ofertas y comunicados se reproducen tal como los publica cada organismo, salvo los títulos en mayúsculas de novedades.json.</p>
+</section>
+<section class="campos-fichero" aria-labelledby="ofertas">
+<h3 id="ofertas">Ofertas (ofertas.json)</h3>
+<p>El campo <code>ofertas</code> contiene todas las ofertas guardadas desde el inicio del portal, abiertas y cerradas, con estos campos:</p>
+<table class="campos"><caption class="sr-only">Campos de cada oferta en ofertas.json</caption>
+<thead><tr><th scope="col">Campo</th><th scope="col">Descripción</th></tr></thead>
+<tbody><tr><th scope="row"><code>id</code></th><td>Identificador estable: la clave del organismo, dos puntos y el identificador interno de la oferta en su portal.</td></tr><tr><th scope="row"><code>organismo</code></th><td>Clave del organismo (<code>organismos</code> en listas.json).</td></tr><tr><th scope="row"><code>codigo</code></th><td>Código o referencia que el portal publica con la oferta; <code>null</code> si no publica ninguno.</td></tr><tr><th scope="row"><code>titulo</code><br><code>titulo_original</code></th><td>Título sin el código interno que algunos portales añaden, y título literal del portal.</td></tr><tr><th scope="row"><code>empresa</code></th><td>Empresa o entidad que contrata.</td></tr><tr><th scope="row"><code>estado</code></th><td><code>abierta</code> o <code>cerrada</code>, según las fechas del plazo y no según la etiqueta de la web.</td></tr><tr><th scope="row"><code>ubicacion</code><br><code>localidad</code><br><code>comunidad</code></th><td>Ubicación literal, localidad deducida del título o de la ficha, y nombre de la comunidad autónoma o, si el puesto está fuera de España, <code>Extranjero</code>.</td></tr><tr><th scope="row"><code>ccaa</code><br><code>provincia</code><br><code>municipio</code></th><td>Códigos del INE de comunidad autónoma, provincia y municipio. Solo se asignan cuando el texto no deja dudas: «Sevilla» puede ser la provincia o la capital, y se queda en provincia. El municipio lleva cinco cifras, las dos de la provincia y tres más, como en la <a href="https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177031&menu=ultiDatos&idp=1254734710990">Relación de municipios del INE</a> a 1 de enero de 2026. Sus nombres están en <code>comunidades</code>, <code>provincias</code> y <code>municipios</code> de listas.json.</td></tr><tr><th scope="row"><code>pais</code></th><td>Código ISO 3166-1 alfa-2 del país (<code>ES</code>, <code>PE</code>…): el del país que indique la fuente o, si no indica ninguno, <code>ES</code> cuando la oferta tiene comunidad autónoma. <code>null</code> si no se sabe. Sus nombres están en <code>paises</code> de listas.json.</td></tr><tr><th scope="row"><code>plazas</code></th><td>Número de plazas.</td></tr><tr><th scope="row"><code>tipo_contrato</code><br><code>contrato</code></th><td>Tipo de contrato (<code>tipos_contrato</code> en listas.json), solo si la fuente lo indica con claridad, y texto literal del contrato. Las becas (<code>beca</code>) están en la sección Becas del portal y no en la portada.</td></tr><tr><th scope="row"><code>convocatoria</code><br><code>tipo_puesto</code><br><code>departamento</code></th><td>Datos que la fuente publica con esas denominaciones, si los publica.</td></tr><tr><th scope="row"><code>plazo_inicio</code><br><code>plazo_fin</code><br><code>plazo_hora</code></th><td>Fechas de inicio y fin del plazo (<code>AAAA-MM-DD</code>) y hora de cierre (<code>HH:MM</code>, hora peninsular). Sin hora, el último día cuenta completo.</td></tr><tr><th scope="row"><code>plazo_regla</code></th><td>Si el organismo no publica la fecha de cierre, la regla literal de la convocatoria («5 días hábiles a partir del día siguiente al de la publicación…») con la que este portal calcula <code>plazo_fin</code>; <code>null</code> en las demás.</td></tr><tr><th scope="row"><code>publicada</code></th><td>Fecha de publicación según la fuente.</td></tr><tr><th scope="row"><code>detectada</code><br><code>cerrada</code></th><td>Momentos (ISO 8601) en que este portal detectó la oferta y en que se cerró.</td></tr><tr><th scope="row"><code>republica</code></th><td>Código de la oferta anterior, si es una nueva publicación de aquella.</td></tr><tr><th scope="row"><code>areas</code></th><td>Áreas profesionales (<code>areas</code> en listas.json). Clasificación orientativa que asigna este portal; puede haber varias o ninguna.</td></tr><tr><th scope="row"><code>perfil</code></th><td>Solo en las ofertas de centros de investigación y universidades: perfil del puesto (<code>perfiles</code> en listas.json), deducido del título por este portal. <code>null</code> en el resto o si el título no lo dice.</td></tr><tr><th scope="row"><code>teletrabajo</code></th><td>Frase literal de la ficha que menciona el teletrabajo; <code>false</code> si la ficha tiene texto y no lo menciona, o lo niega; <code>null</code> si no puede saberse porque la ficha apenas tiene texto (solo remite a las bases, por ejemplo).</td></tr><tr><th scope="row"><code>teletrabajo_estado</code></th><td><code>menciona</code>; <code>sin</code> si la ficha lo niega expresamente («100% presencial»); <code>no_menciona</code> si la ficha tiene texto y no lo nombra (no significa que no lo haya); <code>no_consta</code> si la ficha apenas tiene texto. Es una lectura automática del texto, orientativa.</td></tr><tr><th scope="row"><code>teletrabajo_detalle</code></th><td>Cuánto teletrabajo dice la frase, si lo dice: «hasta el 50 %», «1 día a la semana», «algunos días». <code>null</code> si no lo concreta.</td></tr><tr><th scope="row"><code>url</code><br><code>url_inscripcion</code><br><code>url_portal</code></th><td>Enlaces a la ficha oficial, a la inscripción oficial y a la ficha en este portal.</td></tr></tbody></table>
+</section>
+<section class="campos-fichero" aria-labelledby="procesos">
+<h3 id="procesos">Procesos (procesos.json)</h3>
+<p>El campo <code>procesos</code> contiene todos los procesos selectivos que ha recogido este portal, en marcha y terminados. Solo figuran los organismos que publican sus procesos por fases, con comunicados; los puestos que se publican con ficha y plazo propios están en ofertas.json.</p>
+<p>Primero van los procesos con la inscripción abierta y después los demás, por su último comunicado, del más reciente al más antiguo y con el mismo criterio que los comunicados (ver <code>comunicados</code>). Los datos de cada proceso (tipo, estado, plazo…) son los de la última lectura de la web oficial. Cada proceso en marcha tiene, además, su lista RSS en <code>https://alertapublica.es/feeds/proceso-<var>id</var>.xml</code>.</p>
+<p>Campos de cada proceso:</p>
+<table class="campos"><caption class="sr-only">Campos de cada proceso en procesos.json</caption>
+<thead><tr><th scope="col">Campo</th><th scope="col">Descripción</th></tr></thead>
+<tbody><tr><th scope="row"><code>id</code></th><td>Identificador del proceso, calculado con su organismo y su nombre: se mantiene mientras el organismo no cambie el nombre del proceso. Es el <code>proceso_id</code> de novedades.json.</td></tr><tr><th scope="row"><code>organismo</code></th><td>Clave del organismo (<code>organismos</code> en listas.json).</td></tr><tr><th scope="row"><code>nombre</code></th><td>Nombre literal del proceso.</td></tr><tr><th scope="row"><code>tipo</code></th><td>Tipo de proceso (<code>tipos_proceso</code> en listas.json). Siempre tiene valor: <code>otro</code> es un proceso selectivo sin un tipo más concreto.</td></tr><tr><th scope="row"><code>acceso</code><br><code>tipo_contrato</code><br><code>sistema</code></th><td>Tipo de acceso, tipo de contrato y sistema de selección (<code>accesos</code>, <code>tipos_contrato</code> y <code>sistemas</code> en listas.json), solo si el organismo los indica.</td></tr><tr><th scope="row"><code>estado</code></th><td>Situación del proceso (<code>estados_proceso</code> en listas.json): <code>abierto</code>, con la inscripción abierta; <code>curso</code>, en curso, sin inscripción abierta; <code>no_consta</code>, si el organismo no publica cuándo acaba la inscripción (puede estar abierta o no); <code>finalizado</code>, si el organismo lo da por concluido; <code>retirado</code>, si ya no figura entre los procesos activos de la web oficial y no consta cómo concluyó (no significa que se haya anulado). Los procesos de las autoridades portuarias (organismo <code>puertos</code>), que no indican cuándo acaba el plazo, están en <code>no_consta</code> y pasan a <code>retirado</code> a los 30 días de detectarse. Los procesos en marcha son los <code>abierto</code>, los <code>curso</code> y los <code>no_consta</code>.</td></tr><tr><th scope="row"><code>ubicacion</code><br><code>ccaa</code><br><code>provincia</code></th><td>Ubicación literal del proceso, si el organismo la da (un centro de trabajo o, en las autoridades portuarias, el nombre de la autoridad), y códigos del INE de comunidad autónoma y provincia, solo cuando el texto no deja dudas. No se asigna municipio: un centro o una autoridad portuaria no fijan una localidad.</td></tr><tr><th scope="row"><code>plazo_fin</code><br><code>plazo_hora</code><br><code>url_inscripcion</code></th><td>Fin del plazo (<code>AAAA-MM-DD</code>), hora de cierre (<code>HH:MM</code>, hora peninsular) y enlace de inscripción, solo mientras la inscripción está abierta. Sin hora, el último día cuenta completo.</td></tr><tr><th scope="row"><code>url</code></th><td>Página o documento oficial del proceso.</td></tr><tr><th scope="row"><code>comunicados</code></th><td>Comunicados del proceso, del más reciente al más antiguo. Cada uno tiene <code>fecha</code>, la que publica el organismo (<code>AAAA-MM-DD</code>), o <code>null</code> si no publica ninguna; <code>titulo</code>, literal; <code>url</code>, su documento o, si el organismo no publica uno propio para cada comunicado, la página del proceso; y <code>detectado</code>, el momento (ISO 8601) en que este portal lo detectó, o su primera lectura del organismo si el comunicado ya estaba publicado. Los que no tienen fecha se ordenan por el momento en que se detectaron; los que ya estaban publicados en la primera lectura del organismo van al final, en el orden de la web oficial, y no figuran en novedades.json porque no se sabe cuándo se publicaron. No incluye relaciones de personas.</td></tr></tbody></table>
+</section>
+<section class="campos-fichero" aria-labelledby="novedades">
+<h3 id="novedades">Novedades (novedades.json)</h3>
+<p>El campo <code>dias</code> indica el periodo que abarca el fichero (14 días), y <code>novedades</code> contiene, de la más reciente a la más antigua, las ofertas nuevas o publicadas de nuevo que siguen abiertas y los comunicados nuevos de los procesos:</p>
+<table class="campos"><caption class="sr-only">Campos de cada novedad en novedades.json</caption>
+<thead><tr><th scope="col">Campo</th><th scope="col">Descripción</th></tr></thead>
+<tbody><tr><th scope="row"><code>id</code></th><td>Identificador estable: la misma novedad conserva siempre el mismo <code>id</code>, de modo que puede avisarse una sola vez.</td></tr><tr><th scope="row"><code>fecha</code></th><td>Momento (ISO 8601) en que este portal detectó la novedad. En los comunicados es su <code>detectado</code> de procesos.json.</td></tr><tr><th scope="row"><code>tipo</code></th><td><code>oferta</code> o <code>comunicado</code>.</td></tr><tr><th scope="row"><code>evento</code></th><td>Solo ofertas: <code>new</code> (nueva) o <code>republished</code> (nueva publicación).</td></tr><tr><th scope="row"><code>organismo</code></th><td>Clave del organismo (<code>organismos</code> en listas.json).</td></tr><tr><th scope="row"><code>ccaa</code></th><td>Código del INE de la comunidad autónoma, como en ofertas.json o, en los comunicados, como en procesos.json.</td></tr><tr><th scope="row"><code>extranjero</code></th><td>Solo ofertas: <code>true</code> si el puesto está fuera de España (<code>ccaa</code> es entonces <code>null</code>).</td></tr><tr><th scope="row"><code>tipo_contrato</code><br><code>areas</code><br><code>teletrabajo</code><br><code>teletrabajo_estado</code><br><code>teletrabajo_detalle</code></th><td>Solo ofertas: como en ofertas.json. Las becas llevan <code>tipo_contrato</code> <code>beca</code>.</td></tr><tr><th scope="row"><code>proceso</code><br><code>proceso_id</code></th><td>Solo comunicados: nombre del proceso y su <code>id</code> en procesos.json.</td></tr><tr><th scope="row"><code>titulo</code></th><td>Título de la oferta o del comunicado. Si el organismo lo escribe en mayúsculas, aquí (y en <code>proceso</code>) va en minúsculas con mayúscula inicial, para facilitar la lectura; el texto literal está en ofertas.json y procesos.json.</td></tr><tr><th scope="row"><code>detalle</code></th><td>Solo ofertas: resumen en una línea con la empresa, la ubicación, las plazas y el plazo.</td></tr><tr><th scope="row"><code>url</code></th><td>Ofertas: ficha en este portal. Comunicados: como en procesos.json, su documento oficial o la página del proceso.</td></tr></tbody></table>
+</section>
+<section class="campos-fichero" aria-labelledby="listas">
+<h3 id="listas">Listas (listas.json)</h3>
+<p>Relaciona cada clave con su nombre:</p>
+<table class="campos"><caption class="sr-only">Listas de listas.json</caption>
+<thead><tr><th scope="col">Campo</th><th scope="col">Descripción</th></tr></thead>
+<tbody><tr><th scope="row"><code>comunidades</code></th><td>Comunidades autónomas: <code>ccaa</code> (código del INE) y <code>nombre</code>.</td></tr><tr><th scope="row"><code>provincias</code></th><td>Provincias: <code>provincia</code> (código del INE), <code>nombre</code> en castellano y <code>ccaa</code>, su comunidad autónoma.</td></tr><tr><th scope="row"><code>municipios</code></th><td>Municipios que aparecen en ofertas.json: <code>municipio</code> (código del INE), <code>nombre</code> en castellano, <code>provincia</code> y <code>ccaa</code>. Solo figuran los de alguna oferta; los demás están en la <a href="https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177031&menu=ultiDatos&idp=1254734710990">Relación de municipios del INE</a>.</td></tr><tr><th scope="row"><code>paises</code></th><td>Países que aparecen en ofertas.json: <code>pais</code> (código ISO 3166-1 alfa-2) y <code>nombre</code> en castellano.</td></tr><tr><th scope="row"><code>organismos</code></th><td>Organismos: <code>id</code>, <code>nombre</code>, <code>grupo</code> y <code>url</code>, la página oficial de empleo que lee este portal.</td></tr><tr><th scope="row"><code>areas</code><br><code>perfiles</code><br><code>grupos</code><br><code>tipos_contrato</code><br><code>tipos_proceso</code><br><code>accesos</code><br><code>sistemas</code><br><code>estados_proceso</code></th><td>Áreas profesionales, perfiles de investigación, grupos de organismos, tipos de contrato, tipos de proceso, tipos de acceso, sistemas de selección y estados de los procesos, cada uno con <code>id</code> y <code>nombre</code>.</td></tr></tbody></table>
+</section>
+<h2 id="uso-responsable">Uso responsable</h2>
+<p>Este portal lo mantienen personas ajenas a la Administración, con recursos limitados, gracias a las contribuciones y donaciones de la comunidad. Se ruega hacer un uso responsable de los datos:</p>
+<ul>
+<li>Los ficheros se actualizan unas pocas veces al día (ver <a href="#actualizacion">Actualización</a>); no es necesario consultarlos con mayor frecuencia.</li>
+<li>Para detectar novedades, utilice novedades.json en lugar de descargar ofertas.json o procesos.json completos en cada consulta.</li>
+<li>Pida los ficheros comprimidos (con <code>curl</code>, la opción <code>--compressed</code>): se descarga mucho menos.</li>
+<li>Si su servicio tiene muchas personas usuarias, guarde una copia de los ficheros en su servidor en lugar de que cada navegador los descargue de este portal.</li>
+</ul>
+<h2 id="licencia">Licencia y atribución</h2>
+<p>Los datos pueden reutilizarse con la licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>, citando «Empleo Público Abierto» y enlazando este portal. Los textos, documentos y enlaces de cada oferta y comunicado pertenecen a su organismo.</p>
+<p>Si ofrece un servicio basado en estos datos, indique a sus personas usuarias que la inscripción se realiza en la web oficial de cada organismo: cada oferta incluye sus enlaces en <code>url</code> y <code>url_inscripcion</code>, y cada proceso con la inscripción abierta, en <code>url_inscripcion</code>.</p>
+<script src="../assets/datos.js" defer></script>
+</main>
+<footer class="sitio"><div class="ancho">
+<p class="subir"><a href="#arriba">Volver arriba</a></p>
+<nav class="pie" aria-label="Pie de página"><ul class="pie-destacados"><li><a href="../anuncios/">Procesos en marcha</a></li><li><a href="../historico/">Histórico</a></li></ul><ul class="pie-portal"><li><a href="../acerca/">Acerca de</a></li><li><a href="../datos/" aria-current="page">Datos abiertos</a></li><li><a href="../accesibilidad/">Accesibilidad</a></li><li><a href="../acerca/#quien">Aviso legal y privacidad</a></li><li><a href="../acerca/#contacto">Contacto</a></li></ul></nav>
+<p>Portal independiente y no oficial, sin vinculación con la Administración ni con los organismos citados.</p>
+<p>Última consulta: 26 de diciembre de 2026 a las 12:17.</p>
+</div></footer>
+<a class="subir-flotante" id="subir-flotante" href="#arriba" hidden><span aria-hidden="true">↑</span> Arriba</a>
+<dialog id="ajustes" class="ajustes" aria-labelledby="ajustes-titulo">
+<div class="aj-cab"><h2 id="ajustes-titulo">Apariencia</h2>
+<button type="button" id="ajustes-cerrar">Cerrar</button></div>
+<div class="aj-cuerpo">
+<fieldset><legend>Tema</legend>
+<div class="opciones"><div class="opcion"><input type="radio" id="tema-auto" name="tema" value="auto"><label for="tema-auto">Automático</label></div><div class="opcion"><input type="radio" id="tema-light" name="tema" value="light"><label for="tema-light">Claro</label></div><div class="opcion"><input type="radio" id="tema-sepia" name="tema" value="sepia"><label for="tema-sepia">Sepia</label></div><div class="opcion"><input type="radio" id="tema-dark" name="tema" value="dark"><label for="tema-dark">Oscuro</label></div><div class="opcion"><input type="radio" id="tema-contrast" name="tema" value="contrast"><label for="tema-contrast">Contraste alto</label></div><div class="opcion"><input type="radio" id="tema-custom" name="tema" value="custom"><label for="tema-custom">Personalizado</label></div></div>
+<p class="aj-nota">La opción Automático aplica el tema configurado en su dispositivo.</p>
+<div class="colores" id="colores" hidden>
+<div class="color-fila"><input type="color" id="color-fondo" value="#000000"><label for="color-fondo">Fondo</label></div><div class="color-fila"><input type="color" id="color-texto" value="#000000"><label for="color-texto">Texto</label><output id="contraste-texto" for="color-texto"></output></div><div class="color-fila"><input type="color" id="color-enlaces" value="#000000"><label for="color-enlaces">Enlaces</label><output id="contraste-enlaces" for="color-enlaces"></output></div><div class="color-fila"><input type="color" id="color-titulos" value="#000000"><label for="color-titulos">Títulos</label><output id="contraste-titulos" for="color-titulos"></output></div>
+<p class="aj-nota">Seleccione cuatro colores; el resto se calcula de forma automática. Se indica si alguno no alcanza un contraste de 4,5:1 con el fondo.</p>
+</div></fieldset>
+<fieldset><legend>Letra</legend>
+<div class="opciones"><div class="opcion"><input type="radio" id="fuente-sans" name="fuente" value="sans"><label for="fuente-sans">Sans</label></div><div class="opcion"><input type="radio" id="fuente-serif" name="fuente" value="serif"><label for="fuente-serif">Serif</label></div><div class="opcion"><input type="radio" id="fuente-dyslexic" name="fuente" value="dyslexic"><label for="fuente-dyslexic">Dislexia</label></div></div>
+</fieldset>
+<fieldset><legend>Tamaño de letra</legend>
+<div class="paso"><button type="button" id="fs-menos" aria-label="A menos: reducir el tamaño de letra">A−</button>
+<output id="fs-val" for="fs-menos fs-mas"></output>
+<button type="button" id="fs-mas" aria-label="A más: aumentar el tamaño de letra">A+</button></div>
+<p class="aj-nota">Porcentaje sobre el tamaño de letra configurado en su navegador.</p>
+</fieldset>
+<fieldset><legend>Ancho del contenido</legend>
+<div class="paso"><button type="button" id="ancho-menos" aria-label="Reducir el ancho del contenido">−</button>
+<output id="ancho-val" for="ancho-menos ancho-mas"></output>
+<button type="button" id="ancho-mas" aria-label="Aumentar el ancho del contenido">+</button></div>
+</fieldset>
+<fieldset><legend>Ayudas de lectura</legend>
+<label class="casilla-ajuste"><input type="checkbox" name="extra" value="just"><span>Justificar el texto</span></label>
+<label class="casilla-ajuste"><input type="checkbox" name="extra" value="bionic"><span>Negrita en el inicio de cada palabra<span>Algunos lectores de pantalla pueden leer peor el texto con esta opción.</span></span></label>
+<label class="casilla-ajuste"><input type="checkbox" name="extra" value="focus"><span>Foco: atenuar las ofertas que no se están leyendo<span>Las ofertas atenuadas tienen menos contraste de forma intencionada.</span></span></label>
+</fieldset>
+<p class="aj-nota">Sus ajustes se guardan únicamente en este navegador y no se envían a ningún servidor.</p>
+<p class="aj-nota"><a href="../accesibilidad/">Accesibilidad del portal</a></p>
+</div>
+<div class="aj-pie"><button type="button" id="ajustes-reset">Restablecer apariencia</button></div>
+</dialog>
+<script src="../assets/guardadas.js" defer></script>
+<script src="../assets/filtros.js" defer></script>
+<script src="../assets/subir.js" defer></script>
+<script src="../assets/ajustes.js" defer></script>
+<script src="../assets/compartir.js" defer></script>
+</body>
+</html>

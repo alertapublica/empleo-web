@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'self'">
+<title>Becas · Empleo Público Abierto</title>
+<meta name="description" content="Becas abiertas de empresas y entidades públicas, leídas de sus webs oficiales.">
+<link rel="canonical" href="https://alertapublica.es/becas/">
+<meta property="og:url" content="https://alertapublica.es/becas/">
+<meta property="og:image" content="https://alertapublica.es/assets/tarjeta.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Empleo Público Abierto">
+<meta property="og:title" content="Becas">
+<meta property="og:description" content="Becas abiertas de empresas y entidades públicas, leídas de sus webs oficiales.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Empleo Público Abierto">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/estilos.css">
+<script src="../assets/tema.js"></script>
+<link rel="icon" href="../assets/icono.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/icono-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="../assets/icono-180.png">
+<link rel="alternate" type="application/rss+xml" title="Todas las novedades" href="../feed.xml">
+</head>
+<body id="arriba">
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<header class="sitio">
+<div class="ancho cab">
+<a class="marca" href="../"><img src="../assets/icono.svg" alt="" width="28" height="28"><span class="marca-texto">Empleo Público Abierto</span></a>
+<div class="cab-acciones">
+<button type="button" id="btn-aa" class="btn-cab" aria-haspopup="dialog" hidden><span class="aa" aria-hidden="true">Aa</span> <span class="aa-texto">Apariencia</span></button>
+<button type="button" id="btn-menu" class="btn-cab" hidden aria-expanded="false" aria-controls="nav-principal">Menú</button>
+</div>
+<nav id="nav-principal" class="principal" aria-label="Principal"><ul><li><a href="../">Ofertas</a></li><li><a href="../investigacion/">Investigación</a></li><li><a href="../becas/" aria-current="page">Becas</a></li><li><a href="../organismos/">Organismos</a></li><li><a href="../avisos/">Avisos</a></li></ul></nav>
+</div></header>
+<main id="contenido" class="ancho" tabindex="-1">
+<h1>Becas</h1>
+<p>Lo que las empresas y entidades públicas publican como beca, de formación o de investigación. Una beca no es un contrato laboral: sus condiciones son las de cada convocatoria. Las prácticas con contrato laboral están en <a href="../">Ofertas</a>.</p>
+
+<noscript><p class="nota">Los filtros requieren JavaScript. Sin él, puede consultar la lista completa o suscribirse a los <a href="../avisos/">avisos por comunidad autónoma</a>.</p></noscript>
+<form id="filtros" class="filtros" role="search" aria-label="Buscar ofertas" data-procesos="../anuncios/" hidden>
+<div class="buscador"><label for="q" class="sr-only">Buscar ofertas por palabra</label>
+<input id="q" name="q" type="search" autocomplete="off" placeholder="Puesto, entidad o localidad">
+<button type="submit">Buscar</button></div>
+<div class="pastillas">
+<button type="button" class="pastilla" id="btn-filtros" aria-expanded="false" aria-controls="mas-filtros">Filtros<span id="n-filtros"></span></button>
+<label class="pastilla"><input type="checkbox" name="pronto" value="1"> Cierran en 7 días</label>
+<label class="pastilla" id="pastilla-guardadas" data-tipo="o" hidden><input type="checkbox" name="guardadas" value="1"> Guardadas<span id="n-guardadas"></span></label>
+<a class="como-buscar" href="../acerca/#como-buscar">Cómo buscar</a>
+<div class="orden" id="orden-campo" hidden><label for="orden">Ordenar por</label>
+<select id="orden" name="orden"><option value="reciente">Más recientes</option><option value="plazo">Plazo más próximo</option><option value="empresa">Entidad (A-Z)</option></select></div></div>
+<div class="panel rejilla" id="mas-filtros" hidden>
+<div class="campo"><label for="comunidad">Comunidad autónoma</label>
+<select id="comunidad" name="comunidad"><option value="">Todas</option><option value="Andalucía">Andalucía</option><option value="Comunidad de Madrid">Comunidad de Madrid</option></select></div>
+<div class="campo"><label for="area">Área (orientativa)</label>
+<select id="area" name="area"><option value="">Todas</option><option value="admin">Administración y gestión</option><option value="obras">Construcción, obras y arquitectura</option><option value="economia">Economía, finanzas y estadística</option><option value="tic">Informática y telecomunicaciones</option><option value="ambiente">Medio ambiente, agro y pesca</option><option value="personas">Recursos humanos, formación y PRL</option><option value="transporte">Transporte, náutica y logística</option><option value="ninguna">Sin área</option></select></div>
+<div class="campo"><label for="tipo">Tipo de contrato</label>
+<select id="tipo" name="tipo"><option value="">Todos</option><option value="beca">Beca</option></select></div>
+<div class="campo"><label for="empresa">Entidad</label>
+<select id="empresa" name="empresa"><option value="">Todas</option><option value="Correos">Correos</option><option value="Ineco">Ineco</option></select></div>
+<div class="campo"><label for="grupo">Grupo de organismos</label>
+<select id="grupo" name="grupo"><option value="">Todos</option><option value="sepi">Grupo SEPI</option><option value="estatal">Otras empresas del Estado</option></select></div>
+<div class="campo"><label for="organismo">Organismo</label>
+<select id="organismo" name="organismo"><option value="">Todos</option><optgroup label="Grupo SEPI"><option value="correos">Grupo Correos</option></optgroup><optgroup label="Otras empresas del Estado"><option value="ineco">Ineco</option></optgroup></select></div>
+</div>
+</form>
+<div class="resultados"><p id="estado-filtros" role="status">12 ofertas abiertas.</p><button type="reset" form="filtros" class="quitar" hidden>Quitar filtros</button></div>
+<p class="nota" id="sin-resultados" hidden></p>
+<ol class="ofertas" id="lista-ofertas" data-abiertas="o:tragsa-55272 o:tragsa-55572 o:tragsa-55697 o:tragsa-56487 o:tragsa-57093 o:tragsa-57096 o:tragsa-57372 o:tragsa-57447 o:tragsa-57450 o:tragsa-57619 o:tragsa-57663 o:tragsa-57669 o:tragsa-57795 o:tragsa-57867 o:tragsa-57878 o:tragsa-57899 o:tragsa-57934 o:tragsa-58037 o:tragsa-58092 o:tragsa-58116 o:tragsa-58118 o:tragsa-58157 o:tragsa-58210 o:tragsa-58310 o:tragsa-58339 o:tragsa-58374 o:tragsa-58407 o:tragsa-58416 o:tragsa-58457 o:tragsa-58460 o:tragsa-58470 o:tragsa-58493 o:tragsa-58515 o:tragsa-58544 o:tragsa-58573 o:tragsa-58606 o:tragsa-58630 o:tragsa-58631 o:tragsa-58654 o:tragsa-58669 o:tragsa-58677 o:tragsa-58683 o:tragsa-58686 o:tragsa-58721 o:tragsa-58735 o:tragsa-58736 o:tragsa-58742 o:tragsa-58780 o:tragsa-58783 o:tragsa-58786 o:tragsa-58798 o:tragsa-58803 o:tragsa-58806 o:tragsa-58828 o:tragsa-58846 o:tragsa-58848 o:tragsa-58908 o:tragsa-58915 o:tragsa-58928 o:tragsa-58936 o:tragsa-58946 o:tragsa-58954 o:tragsa-58988 o:tragsa-58998 o:tragsa-59000 o:tragsa-59002 o:tragsa-59003 o:tragsa-59005 o:tragsa-59013 o:tragsa-59014 o:tragsa-59020 o:tragsa-59021 o:tragsa-59031 o:tragsa-59041 o:tragsa-59055 o:tragsa-59059 o:tragsa-59060 o:tragsa-59063 o:tragsa-59066 o:tragsa-59069 o:tragsa-59070 o:tragsa-59072 o:tragsa-59075 o:tragsa-59081 o:tragsa-59084 o:tragsa-59093 o:tragsa-59101 o:tragsa-59104 o:tragsa-59105 o:tragsa-59106 o:tragsa-59109 o:tragsa-59112 o:tragsa-59121 o:tragsa-59123 o:tragsa-59132 o:tragsa-59139 o:tragsa-59147 o:tragsa-59149 o:tragsa-59150 o:tragsa-59153 o:tragsa-59154 o:tragsa-59158 o:tragsa-59159 o:tragsa-59162 o:tragsa-59163 o:tragsa-59166 o:tragsa-59169 o:tragsa-59175 o:tragsa-59177 o:tragsa-59183 o:tragsa-59186 o:tragsa-59196 o:tragsa-59200 o:tragsa-59203 o:tragsa-59205 o:tragsa-59216 o:tragsa-59233 o:tragsa-59244 o:tragsa-59245 o:tragsa-59250 o:tragsa-59257 o:tragsa-59265 o:tragsa-59266 o:tragsa-59268 o:tragsa-59275 o:tragsa-59283 o:tragsa-59285 o:tragsa-59287 o:tragsa-59289 o:tragsa-59298 o:tragsa-59302 o:tragsa-59306 o:tragsa-59307 o:tragsa-59309 o:tragsa-59310 o:tragsa-59312 o:tragsa-59316 o:tragsa-59318 o:tragsa-59319 o:tragsa-59322 o:tragsa-59324 o:tragsa-59325 o:tragsa-59332 o:tragsa-59337 o:tragsa-59339 o:tragsa-59350 o:efe-tro2026-36-01-y-37-01-tr-a-2025-10-02 o:navantia-1380651355 o:navantia-1380651455 o:navantia-1380651555 o:navantia-1380652055 o:navantia-1380652255 o:navantia-1380652655 o:navantia-1380654155 o:navantia-1380655355 o:navantia-1381354355 o:navantia-1381357155 o:navantia-1381357555 o:navantia-1381358555 o:navantia-1381359255 o:navantia-1381383855 o:navantia-1381384955 o:navantia-1381385155 o:navantia-1381385755 o:navantia-1381386055 o:navantia-1381390655 o:navantia-1381397455 o:navantia-1381407455 o:navantia-1381409955 o:navantia-1381425055 o:navantia-1381425555 o:navantia-1381962855 o:navantia-1381962955 o:navantia-1381963155 o:navantia-1381963855 o:navantia-1381963955 o:navantia-1381964355 o:navantia-1381964855 o:navantia-1381964955 o:navantia-1381965055 o:navantia-1381965355 o:navantia-1381965455 o:navantia-1381965755 o:navantia-1381966555 o:navantia-1381966755 o:navantia-1381967255 o:navantia-1381967555 o:navantia-1381968255 o:navantia-1381968355 o:navantia-1381969055 o:navantia-1381969155 o:navantia-1381969355 o:navantia-1381969755 o:navantia-1381969955 o:navantia-1381970155 o:navantia-1381971355 o:navantia-1381971655 o:navantia-1381971855 o:navantia-1381972255 o:navantia-1381972455 o:navantia-1381972555 o:navantia-1381972855 o:navantia-1381974055 o:navantia-1381979355 o:navantia-1381979855 o:navantia-1381980555 o:navantia-1381980955 o:navantia-1381981455 o:navantia-1381981855 o:navantia-1381982155 o:navantia-1381982255 o:navantia-1381982855 o:navantia-1381983755 o:navantia-1381983955 o:navantia-1381984955 o:navantia-1381985355 o:navantia-1381985555 o:navantia-1381985755 o:navantia-1381986055 o:navantia-1381987455 o:navantia-1381987755 o:navantia-1381988255 o:navantia-1381989055 o:navantia-1381989655 o:navantia-1381989955 o:navantia-1381991355 o:navantia-1381991855 o:navantia-1381994255 o:navantia-1381995555 o:navantia-1381997255 o:navantia-1381998655 o:navantia-1381999455 o:navantia-1382000055 o:navantia-1382000355 o:navantia-1382001355 o:navantia-1382001755 o:navantia-1382002655 o:navantia-1382003355 o:navantia-1382003755 o:navantia-1382003955 o:navantia-1382004055 o:navantia-1382004155 o:navantia-1382004555 o:navantia-1382007155 o:navantia-1382008055 o:navantia-1382019855 o:navantia-1382024355 o:navantia-1382044855 o:navantia-1382047355 o:navantia-1382049655 o:enusa-891-ttingnuc o:enusa-894-ttintc o:enusa-896-jflog o:enusa-897-opemant o:enresa-do-de-26-035 o:enresa-do-de-26-053 o:etsa-rh2026051 o:cofivacasa-bases-direccion-juridica-tasa-reposicion-octubre-2026 o:zarzuela-control-accesos-dic-2026-fijo-discontinuo o:zarzuela-taquillero-a-apuestas-dic-2026-fijo-discontinuo o:zarzuela-tecnico-a-de-cumplimiento o:mercasa-tecnico-a-experto-a-apoyo-area-financiera o:mercasa-tecnico-a-experto-a-area-tic o:hunosa-p2026-02 o:hunosa-p2026-03 o:mayasa-tecnico-a-de-apoyo-dehesa-de-castilseras o:enaire-20261217 o:puertos-jefea-de-division-de-accesibilidad-terrestre o:puertos-responsable-de-cambio-climatico-nivel-del-mar o:puertos-responsable-de-sostenibilidad o:puertos-tecnicoa-de-sistemas-de-ayudas-la-navegacion o:senasa-106-26 o:senasa-107-26 o:senasa-122-26 o:senasa-123-26 o:senasa-124-26 o:senasa-125-26 o:senasa-126-26 o:senasa-127-26 o:senasa-128-26 o:senasa-21-26 o:senasa-41-26 o:senasa-73-26 o:senasa-77-26 o:senasa-87-26 o:senasa-93-26 o:senasa-97-26 o:senasa-98-26 o:isdefe-2706 o:isdefe-2707 o:isdefe-2709 o:isdefe-2710 o:isdefe-2711 o:isdefe-2712 o:renfe-1380578457 o:renfe-1380700057 o:renfe-1380837857 o:renfe-1380839457 o:renfe-1380844457 o:renfe-1380944157 o:renfe-1380944357 o:renfe-1380944457 o:renfe-1380947157 o:renfe-1380948157 o:renfe-1380948457 o:ineco-2888182 o:ineco-3046263 o:ineco-3130079 o:ineco-3130545 o:ineco-3142903 o:ineco-3146137 o:ineco-3156809 o:ineco-3187287 o:ineco-3193510 o:ineco-3196563 o:ineco-3204630 o:ineco-3205940 o:ineco-3211402 o:ineco-3211404 o:ineco-3211405 o:ineco-3214523 o:ineco-3220435 o:ineco-3225099 o:ineco-3225100 o:ineco-3225145 o:ineco-3225147 o:ineco-3227788 o:ineco-3229317 o:ineco-3234073 o:ineco-3234478 o:ineco-3235009 o:ineco-3237498 o:ineco-3238943 o:ineco-3238963 o:ineco-3242137 o:ineco-3244678 o:ineco-3245299 o:ineco-3248951 o:ineco-3260875 o:ineco-3269686 o:ineco-3270808 o:ineco-3272754 o:ineco-3273845 o:ineco-3273859 o:ineco-3273860 o:ineco-3273863 o:ineco-3273864 o:ineco-3273865 o:ineco-3273882 o:ineco-3275492 o:ineco-3275508 o:ineco-3277555 o:ineco-3278335 o:ineco-3280876 o:ineco-3281599 o:ineco-3285205 o:ineco-3287254 o:ineco-3289839 o:ineco-3290210 o:ineco-3290211 o:ineco-3291880 o:ineco-3292539 o:ineco-3295558 o:ineco-3295644 o:ineco-3296948 o:ineco-3299063 o:ineco-3300106 o:ineco-3302183 o:ineco-3302211 o:ineco-3303867 o:ineco-3305260 o:ineco-3306221 o:ineco-3308439 o:ineco-3309143 o:ineco-3314760 o:ineco-3314782 o:ineco-3315473 o:ineco-3315658 o:ineco-3316044 o:ineco-3316470 o:ineco-3321133 o:ineco-3322584 o:ineco-3323635 o:ineco-3323821 o:ineco-3325065 o:ineco-3330128 o:ineco-3341519 o:ineco-3343177 o:ineco-3346954 o:ineco-3348358 o:ineco-3353090 o:ineco-3358601 o:ineco-3358921 o:ineco-3359716 o:ineco-3361118 o:ineco-3361130 o:ineco-3361750 o:ineco-3363419 o:ineco-3363421 o:ineco-3363422 o:ineco-3363426 o:ineco-3364044 o:ineco-3364045 o:ineco-3365271 o:ineco-3365874 o:ineco-3365891 o:ineco-3366047 o:ineco-3366067 o:ineco-3367443 o:ineco-3368184 o:ineco-3368688 o:ineco-3371799 o:ineco-3371801 o:ineco-3372419 o:ineco-3374394 o:ineco-3374395 o:ineco-3374396 o:ineco-3374397 o:ineco-3375445 o:ineco-3376019 o:ineco-3376525 o:ineco-3376866 o:ineco-3376867 o:ineco-3376868 o:ineco-3381188 o:ineco-3382058 o:ineco-3382077 o:ineco-3382599 o:ineco-3383286 o:ineco-3383595 o:ineco-3383596 o:ineco-3383605 o:ineco-3383607 o:ineco-3383641 o:ineco-3383664 o:ineco-3383694 o:ineco-3383738 o:ineco-3383821 o:ineco-3384546 o:ineco-3384547 o:ineco-3384947 o:ineco-3385300 o:ineco-3385309 o:ineco-3385312 o:ineco-3385313 o:ineco-3385332 o:ineco-3385333 o:ineco-3385334 o:ineco-3385892 o:ineco-3385894 o:ineco-3385895 o:ineco-3385896 o:ineco-3386149 o:ineco-3386549 o:ineco-3387002 o:ineco-3387345 o:ineco-3387546 o:ineco-3387650 o:ineco-3387664 o:ineco-3387665 o:ineco-3387747 o:ineco-3387850 o:ineco-3387948 o:ineco-3387949 o:ineco-3387950 o:ineco-3387951 o:ineco-3387952 o:ineco-3387953 o:ineco-3387967 o:ineco-3387968 o:ineco-3387969 o:ineco-3387970 o:ineco-3387971 o:ineco-3387972 o:ineco-3387973 o:ineco-3387974 o:ineco-3388009 o:ineco-3388011 o:ineco-3388022 o:ineco-3388023 o:ineco-3388025 o:ineco-3388026 o:ineco-3388027 o:ineco-3388028 o:ineco-3388029 o:ineco-3388050 o:ineco-3388058 o:ineco-3388163 o:ineco-3388175 o:ineco-3388176 o:ineco-3388177 o:ineco-3388181 o:ineco-3388182 o:ineco-3388194 o:ineco-3388216 o:ineco-3388251 o:ineco-3388252 o:ineco-3388263 o:ineco-3388264 o:ineco-3388311 o:ineco-3388356 o:ineco-3388357 o:ineco-3388533 o:fgc-1380302557 o:fgc-1380326257 o:gesplan-27860-2026-direccion-planificacion-territorial-y-reto-demografico-arquitecto-a-en-practicas o:gesplan-27860-2026-tg26-000-arquitecto-a-en-practicas-gc-acf2de6c-68a6-4368-993e-530f3791e1ee o:sarga-director-a-factultativo-a-polivalente-proyectos-y-obras-20261223 o:sarga-tecnico-a-gestion-administrativa-forestal-20261223 o:sarga-tecnico-a-servicios-agrarios-sanidad-animal-20261215 o:ccma-3322 o:ccma-3323 o:ccma-3324 o:andalucia-681568 o:andalucia-698713 o:andalucia-700474 o:andalucia-700504 o:andalucia-700561 o:andalucia-701011 o:andalucia-701137 o:andalucia-701878 o:andalucia-701881 o:andalucia-702385 o:andalucia-702730 o:emt-convocatoria-1-plaza-jefe-a-de-departamento-de-prl o:emt-convocatoria-1-plaza-titulado-a-superior-divis-2 o:emt-convocatoria-1-plazajefe-a-de-division-asesoria-ju o:emt-convocatoria-1-plazatitulado-a-superior-division-d o:emt-convocatoria-2-plazastitulado-a-superior-direccion o:emt-convocatoria-25-plazas-operador-primera-bicimad-ma o:bsm-1163187055 o:bsm-1332241855 o:bsm-1338282555 o:bsm-1338406055 o:bsm-1345091455 o:bsm-1345660355 o:bsm-1348860555 o:bsm-1361461855 o:bsm-1367851955 o:bsm-1367852055 o:bsm-1367852455 o:bsm-1367852655 o:bsm-1368200755 o:bsm-1370214555 o:bsm-1373793455 o:bsm-1375747655 o:bsm-1377371755 o:bsm-1377687555 o:bsm-1378831355 o:bsm-1380645655 o:bsm-1381117355 o:bsm-1382022955 o:bsm-1382023255 o:emacsa-30 o:ciber-3923 o:ciber-3924 o:ciber-3925 o:ciber-3926 o:ciber-3927 o:ciber-3928 o:ciber-3929 o:ciber-3930 o:ciber-3931 o:ciber-3932 o:ciber-3933 o:ciber-3934 o:ciber-3935 o:ciber-3936 o:ciber-3937 o:idibell-1832 o:idibell-2144 o:idibell-2200 o:idibell-2297 o:idibell-2325 o:idibell-2399 o:idibell-2402 o:idibell-2407 o:idibell-2415 o:idibell-2416 o:idibell-2417 o:idibell-2418 o:idibell-2419 o:idibell-2420 o:idibell-2421 o:idibell-2422 o:idibell-2428 o:idibell-2433 o:idibell-2434 o:idibell-2436 o:idibaps-fu-327-2026 o:idibaps-fu-337-2026 o:idibaps-fu-346-2026 o:idibaps-fu-371-2026 o:idibaps-fu-410-2026 o:idibaps-fu-411-2026 o:idibaps-fu-412-2026 o:idibaps-fu-413-2026 o:idibaps-fu-414-2026 o:idibaps-fu-415-2026 o:idibaps-fu-416-2026 o:idibaps-fu-417-2026 o:idibaps-fu-418-2026 o:idibaps-fu-419-2026 o:idibaps-fu-420-2026 o:idibaps-fu-421-2026 o:idibaps-fu-422-2026 o:fisabio-894 o:fisabio-895 o:fisabio-896 o:fisabio-897 o:idisba-2026-62-nagap o:navarrabiomed-26-46 o:navarrabiomed-26-47 o:navarrabiomed-26-48 o:navarrabiomed-26-49 o:iisaragon-rrhh-26-056 o:iisaragon-rrhh-26-057 o:iisaragon-rrhh-26-058 o:irb-8525941 o:irb-8815739 o:irb-8818123 o:irb-8849137 o:irb-8889297 o:irb-8918733 o:irb-8919471 o:irb-8939815 o:ciqus-contratos-de-iniciacion-la-investigacion-ciqus-2026 o:cimus-5207 o:fisevi-18759 o:fisevi-18771 o:fisevi-18774 o:fisevi-18777 o:fisevi-18784 o:fisevi-18787 o:fisevi-18788 o:fisevi-18794 o:fisevi-18795 o:fisevi-18796 o:fisevi-18810 o:imib-ffis26-c04 o:imib-imib26-c92 o:irycis-c81-26 o:cnic-exp-tec-prl-12-26 o:cnic-exp-tgc-12-26 o:cnic-posdoc-hs-11-26 o:cnic-predoc-p1-11-26 o:cnic-predoc-p5-11-26 o:cnic-postdoc-jlp-11-26 o:cnic-postdoc-map-11-26 o:cnic-repo-tecespi-uvv-12-26 o:cnic-repo-associate-prof-12-26 o:cnic-repo-hu-12-26 o:cnic-tcyp-jaa-12-26-sustitucion-persona-trabajadora o:galiciasur-319 o:fibao-1520 o:fibao-1521 o:fibao-1522 o:fibao-1523 o:fibao-1524 o:fibao-1525 o:fibao-1526 o:fibao-1527 o:fibao-1528 o:iisgm-147 o:imdea-energia-456 o:ifapa-66046 o:ifapa-66047 o:ifapa-66048 o:uhu-convocatoria-publica-cttcion-de-tituladoa-grado-medio-con-cargo-la-ayuda-ramon-y o:usc-convocatoria-publica-ordinaria-162026-contratracion-persoal-colaborar-actividades-proxectos-investigacion o:udc-2026-cp-313 o:udc-2026-cp-314 o:udc-2026-cp-317 o:udc-2026-cp-318 o:udc-2026-cp-319 o:udc-2026-cp-320 o:udc-2026-cp-321 o:udc-2026-cp-322 o:udc-2026-cp-323 o:udc-2026-cp-324 o:upf-upf26-tsticmt3-si-tecnic-a-suport-tic-pool-tarda o:uji-3617 o:uji-3618 o:uji-3624 o:uji-3625 o:uji-3627 o:uji-3628 o:uji-3629 o:uv-1286515920972 o:uv-1286515925146 o:uv-1286515926337 o:uv-1286516562685 o:uv-1286516563042 o:uv-1286516617183 o:uv-1286516984495 o:uv-1286516984667 o:uv-1286516984753 o:uv-1286516984953 o:uv-1286517190826 o:uv-1286517191199 o:uv-1286517288800 o:uv-1286517288960 o:uv-1286517289274 o:uv-1286517289675 o:uv-1286517317633 o:uv-1286517318584 o:udl-33-2026-rec o:udl-34-2026-rec o:udl-35-2026-rec o:udl-36-2026-rec o:udl-37-2026-rec o:udl-59-2026-b26009 o:udl-60-2026-n26015 o:udl-63-2026-n26027 o:udl-64-2026-n26068">
+<li data-texto="beca movilidad y planificacion territorial 29262 - beca movilidad y planificacion territorial 29262 ineco madrid  comunidad de madrid     beca" data-comunidad="Comunidad de Madrid" data-organismo="ineco" data-grupo="estatal" data-empresa="Ineco" data-area="obras tic" data-tipo="beca" data-teletrabajo="0" data-plazo="9999" data-publicada="2026-12-21" data-pronto="0" data-guardar="o:ineco-3387298">
+<h2><a href="../ofertas/ineco-3387298/">Beca movilidad y planificación territorial</a></h2>
+<p>Ineco · Madrid · 1 plaza <span class="dato">· Beca</span></p>
+<p class="plazo">Plazo: no consta <span class="dato">· Publicada el <time datetime="2026-12-21">21 de diciembre de 2026</time></span></p>
+<div class="tarjeta-acciones"></div>
+</li>
+<li data-texto="beca transformacion y gobernanza organizativa 29274 - beca transformacion y gobernanza organizativa 29274 ineco madrid  comunidad de madrid     beca" data-comunidad="Comunidad de Madrid" data-organismo="ineco" data-grupo="estatal" data-empresa="Ineco" data-area="economia" data-tipo="beca" data-teletrabajo="0" data-plazo="9999" data-publicada="2026-12-17" data-pronto="0" data-guardar="o:ineco-3387001">
+<h2><a href="../ofertas/ineco-3387001/">Beca transformación y gobernanza organizativa</a></h2>
+<p>Ineco · Madrid · 1 plaza <span class="dato">· Beca</span></p>
+<p class="plazo">Plazo: no consta <span class="dato">· Publicada el <time datetime="2026-12-17">17 de diciembre de 2026</time></span></p>
+<div class="tarjeta-acciones"></div>
+</li>
+<li data-texto="beca sostenibilidad y cambio climatico 29277- beca sostenibilidad y cambio climatico 29277 ineco madrid  comunidad de madrid     beca" data-comunidad="Comunidad de Madrid" data-organismo="ineco" data-grupo="estatal" data-empresa="Ineco" data-area="ambiente" data-tipo="beca" data-teletrabajo="0" data-plazo="9999" data-publicada="2026-12-17" data-pronto="0" data-guardar="o:ineco-3387194">
+<h2><a href="../ofertas/ineco-3387194/">Beca sostenibilidad y cambio climático</a></h2>
+<p>Ineco · Madrid · 1 plaza <span class="dato">· Beca</span></p>
+<p class="plazo">Plazo: no consta <span class="dato">· Publicada el <time datetime="2026-12-17">17 de diciembre de 2026</time></span></p>
+<div class="tarjeta-acciones"></div>
+</li>
+<li data-texto="beca datos e ia 29287 - beca datos e ia 29287 ineco madrid  comunidad de madrid     beca" data-comunidad="Comunidad de Madrid" data-organismo="ineco" data-grupo="estatal" data-empresa="Ineco" data-area="tic" data-tipo="beca" data-teletrabajo="0" data-plazo="9999" data-publicada="2026-12-16" data-pronto="0" data-guardar="o:ineco-3387124">
+<h2><a href="../ofertas/ineco-3387124/">Beca Datos e IA</a></h2>
+<p>Ineco · Madrid · 1 plaza <span class="dato">· Beca</span></p>
+<p class="plazo">Plazo: no consta <span class="dato">· Publicada el <time datetime="2026-12-16">16 de diciembre de 2026</time></span></p>
+<div class="tarjeta-acciones"></div>
+</li>
+<li data-texto="beca apoyo politicas publicas 29273 - beca apoyo politicas publicas 29273 ineco madrid  comunidad de madrid     beca" data-comunidad="Comunidad de Madrid" data-organismo="ineco" data-grupo="estatal" data-empresa="Ineco" data-area="ninguna" data-tipo="beca" data-teletrabajo="0" data-plazo="9999" data-publicada="2026-12-15" data-pronto="0" data-guardar="o:ineco-3386484">
+<h2><a href="../ofertas/ineco-3386484/">Beca apoyo políticas públicas</a></h2>
+<p>Ineco · Madrid · 1 plaza <span class="dato">· Beca</span></p>
+<p class="plazo">Plazo: no consta <span class="dato">· Publicada el <time datetime="2026-12-15">15 de diciembre de 2026</time></span></p>
+<div class="tarjeta-acciones"></div>
+</li>
+<li data-texto="beca de gobierno del dato e ia 29139 - beca de gobierno del dato e ia 29139 ineco madrid  comunidad de madrid     beca" data-comunidad="Comunidad de Madrid" data-organismo="ineco" data-grupo="estatal" data-empresa="Ineco" data-area="tic" data-tipo="beca" data-teletrabajo="0" data-plazo="9999" data-publicada="2026-11-24" data-pronto="0" data-guardar="o:ineco-3382584">
+<h2><a href="../ofertas/ineco-3382584/">Beca de Gobierno del Dato e IA</a></h2>
+<p>Ineco · Madrid · 1 plaza <span class="dato">· Beca</span></p>
+<p class="plazo">Plazo: no consta <span class="dato">· Publicada el <time datetime="2026-11-24">24 de noviembre de 2026</time></span></p>
+<div class="tarjeta-acciones"></div>
+</li>
+<li data-texto="jovenes talentos correos express 2026-2027 seguridad salud y bienestar   correos madrid  comunidad de madrid correos express · sede central    beca" data-comunidad="Comunidad de Madrid" data-organismo="correos" data-grupo="sepi" data-empresa="Correos" data-area="personas" data-tipo="beca" data-teletrabajo="0" data-plazo="2027-01-01" data-publicada="2026-11-02" data-pronto="1" data-guardar="o:correos-1413480533">
+<h2><a href="../ofertas/correos-1413480533/">Jóvenes Talentos Correos Express 2026-2027 Seguridad Salud y Bienestar</a></h2>
+<p>Correos · Madrid · Plazas: no consta <span class="dato">· Beca</span></p>
+<p class="plazo">Plazo: hasta el <time datetime="2027-01-01">viernes, 1 de enero de 2027</time> <span class="dato">· Publicada el <time datetime="2026-11-02">2 de noviembre de 2026</time></span></p>
+<div class="tarjeta-acciones"></div>
+</li>
+<li data-texto="becario/a de ingenieria civil o ingenieria de caminos, canales y puertos 29049 - becario/a de ingenieria civil o ingenieria de caminos, canales y puertos 29049 ineco madrid  comunidad de madrid     beca" data-comunidad="Comunidad de Madrid" data-organismo="ineco" data-grupo="estatal" data-empresa="Ineco" data-area="obras" data-tipo="beca" data-teletrabajo="0" data-plazo="9999" data-publicada="2026-10-27" data-pronto="0" data-guardar="o:ineco-3374583">
+<h2><a href="../ofertas/ineco-3374583/">Becario/a de Ingenieria Civil o Ingeniería de Caminos, Canales y Puertos</a></h2>
+<p>Ineco · Madrid · 1 plaza <span class="dato">· Beca</span></p>
+<p class="plazo">Plazo: no consta <span class="dato">· Publicada el <time datetime="2026-10-27">27 de octubre de 2026</time></span></p>
+<div class="tarjeta-acciones"></div>
+</li>
+<li data-texto="becario/a apoyo equipo de proyectos ferroviarios 29022 - becario/a apoyo equipo de proyectos ferroviarios 29022 ineco cadiz  andalucia     beca" data-comunidad="Andalucía" data-organismo="ineco" data-grupo="estatal" data-empresa="Ineco" data-area="transporte" data-tipo="beca" data-teletrabajo="0" data-plazo="9999" data-publicada="2026-10-21" data-pronto="0" data-guardar="o:ineco-3372227">
+<h2><a href="../ofertas/ineco-3372227/">Becario/a apoyo equipo de proyectos ferroviarios</a></h2>
+<p>Ineco · Cádiz · 1 plaza <span class="dato">· Beca</span></p>
+<p class="plazo">Plazo: no consta <span class="dato">· Publicada el <time datetime="2026-10-21">21 de octubre de 2026</time></span></p>
+<div class="tarjeta-acciones"></div>
+</li>
+<li data-texto="beca responsabilidad social corporativa 28984 - beca responsabilidad social corporativa 28984 ineco madrid  comunidad de madrid     beca" data-comunidad="Comunidad de Madrid" data-organismo="ineco" data-grupo="estatal" data-empresa="Ineco" data-area="economia admin" data-tipo="beca" data-teletrabajo="0" data-plazo="9999" data-publicada="2026-10-09" data-pronto="0" data-guardar="o:ineco-3369199">
+<h2><a href="../ofertas/ineco-3369199/">Beca Responsabilidad Social Corporativa</a></h2>
+<p>Ineco · Madrid · 1 plaza <span class="dato">· Beca</span></p>
+<p class="plazo">Plazo: no consta <span class="dato">· Publicada el <time datetime="2026-10-09">9 de octubre de 2026</time></span></p>
+<div class="tarjeta-acciones"></div>
+</li>
+<li data-texto="beca de topografia 28819 - beca de topografia 28819 ineco madrid  comunidad de madrid     beca" data-comunidad="Comunidad de Madrid" data-organismo="ineco" data-grupo="estatal" data-empresa="Ineco" data-area="obras" data-tipo="beca" data-teletrabajo="0" data-plazo="9999" data-publicada="2026-08-04" data-pronto="0" data-guardar="o:ineco-3345220">
+<h2><a href="../ofertas/ineco-3345220/">Beca de Topografía</a></h2>
+<p>Ineco · Madrid · 1 plaza <span class="dato">· Beca</span></p>
+<p class="plazo">Plazo: no consta <span class="dato">· Publicada el <time datetime="2026-08-04">4 de agosto de 2026</time></span></p>
+<div class="tarjeta-acciones"></div>
+</li>
+<li data-texto="beca en proyectos de ingenieria civil 28429 - beca en proyectos de ingenieria civil 28429 ineco madrid  comunidad de madrid     beca" data-comunidad="Comunidad de Madrid" data-organismo="ineco" data-grupo="estatal" data-empresa="Ineco" data-area="obras" data-tipo="beca" data-teletrabajo="0" data-plazo="9999" data-publicada="2026-05-05" data-pronto="0" data-guardar="o:ineco-3307671">
+<h2><a href="../ofertas/ineco-3307671/">Beca en Proyectos de Ingeniería Civil</a></h2>
+<p>Ineco · Madrid · 1 plaza <span class="dato">· Beca</span></p>
+<p class="plazo">Plazo: no consta <span class="dato">· Publicada el <time datetime="2026-05-05">5 de mayo de 2026</time></span></p>
+<div class="tarjeta-acciones"></div>
+</li>
+</ol>
+</main>
+<footer class="sitio"><div class="ancho">
+<p class="subir"><a href="#arriba">Volver arriba</a></p>
+<nav class="pie" aria-label="Pie de página"><ul class="pie-destacados"><li><a href="../anuncios/">Procesos en marcha</a></li><li><a href="../historico/">Histórico</a></li></ul><ul class="pie-portal"><li><a href="../acerca/">Acerca de</a></li><li><a href="../datos/">Datos abiertos</a></li><li><a href="../accesibilidad/">Accesibilidad</a></li><li><a href="../acerca/#quien">Aviso legal y privacidad</a></li><li><a href="../acerca/#contacto">Contacto</a></li></ul></nav>
+<p>Portal independiente y no oficial, sin vinculación con la Administración ni con los organismos citados.</p>
+<p>Última consulta: 26 de diciembre de 2026 a las 12:17.</p>
+</div></footer>
+<a class="subir-flotante" id="subir-flotante" href="#arriba" hidden><span aria-hidden="true">↑</span> Arriba</a>
+<dialog id="ajustes" class="ajustes" aria-labelledby="ajustes-titulo">
+<div class="aj-cab"><h2 id="ajustes-titulo">Apariencia</h2>
+<button type="button" id="ajustes-cerrar">Cerrar</button></div>
+<div class="aj-cuerpo">
+<fieldset><legend>Tema</legend>
+<div class="opciones"><div class="opcion"><input type="radio" id="tema-auto" name="tema" value="auto"><label for="tema-auto">Automático</label></div><div class="opcion"><input type="radio" id="tema-light" name="tema" value="light"><label for="tema-light">Claro</label></div><div class="opcion"><input type="radio" id="tema-sepia" name="tema" value="sepia"><label for="tema-sepia">Sepia</label></div><div class="opcion"><input type="radio" id="tema-dark" name="tema" value="dark"><label for="tema-dark">Oscuro</label></div><div class="opcion"><input type="radio" id="tema-contrast" name="tema" value="contrast"><label for="tema-contrast">Contraste alto</label></div><div class="opcion"><input type="radio" id="tema-custom" name="tema" value="custom"><label for="tema-custom">Personalizado</label></div></div>
+<p class="aj-nota">La opción Automático aplica el tema configurado en su dispositivo.</p>
+<div class="colores" id="colores" hidden>
+<div class="color-fila"><input type="color" id="color-fondo" value="#000000"><label for="color-fondo">Fondo</label></div><div class="color-fila"><input type="color" id="color-texto" value="#000000"><label for="color-texto">Texto</label><output id="contraste-texto" for="color-texto"></output></div><div class="color-fila"><input type="color" id="color-enlaces" value="#000000"><label for="color-enlaces">Enlaces</label><output id="contraste-enlaces" for="color-enlaces"></output></div><div class="color-fila"><input type="color" id="color-titulos" value="#000000"><label for="color-titulos">Títulos</label><output id="contraste-titulos" for="color-titulos"></output></div>
+<p class="aj-nota">Seleccione cuatro colores; el resto se calcula de forma automática. Se indica si alguno no alcanza un contraste de 4,5:1 con el fondo.</p>
+</div></fieldset>
+<fieldset><legend>Letra</legend>
+<div class="opciones"><div class="opcion"><input type="radio" id="fuente-sans" name="fuente" value="sans"><label for="fuente-sans">Sans</label></div><div class="opcion"><input type="radio" id="fuente-serif" name="fuente" value="serif"><label for="fuente-serif">Serif</label></div><div class="opcion"><input type="radio" id="fuente-dyslexic" name="fuente" value="dyslexic"><label for="fuente-dyslexic">Dislexia</label></div></div>
+</fieldset>
+<fieldset><legend>Tamaño de letra</legend>
+<div class="paso"><button type="button" id="fs-menos" aria-label="A menos: reducir el tamaño de letra">A−</button>
+<output id="fs-val" for="fs-menos fs-mas"></output>
+<button type="button" id="fs-mas" aria-label="A más: aumentar el tamaño de letra">A+</button></div>
+<p class="aj-nota">Porcentaje sobre el tamaño de letra configurado en su navegador.</p>
+</fieldset>
+<fieldset><legend>Ancho del contenido</legend>
+<div class="paso"><button type="button" id="ancho-menos" aria-label="Reducir el ancho del contenido">−</button>
+<output id="ancho-val" for="ancho-menos ancho-mas"></output>
+<button type="button" id="ancho-mas" aria-label="Aumentar el ancho del contenido">+</button></div>
+</fieldset>
+<fieldset><legend>Ayudas de lectura</legend>
+<label class="casilla-ajuste"><input type="checkbox" name="extra" value="just"><span>Justificar el texto</span></label>
+<label class="casilla-ajuste"><input type="checkbox" name="extra" value="bionic"><span>Negrita en el inicio de cada palabra<span>Algunos lectores de pantalla pueden leer peor el texto con esta opción.</span></span></label>
+<label class="casilla-ajuste"><input type="checkbox" name="extra" value="focus"><span>Foco: atenuar las ofertas que no se están leyendo<span>Las ofertas atenuadas tienen menos contraste de forma intencionada.</span></span></label>
+</fieldset>
+<p class="aj-nota">Sus ajustes se guardan únicamente en este navegador y no se envían a ningún servidor.</p>
+<p class="aj-nota"><a href="../accesibilidad/">Accesibilidad del portal</a></p>
+</div>
+<div class="aj-pie"><button type="button" id="ajustes-reset">Restablecer apariencia</button></div>
+</dialog>
+<script src="../assets/guardadas.js" defer></script>
+<script src="../assets/filtros.js" defer></script>
+<script src="../assets/subir.js" defer></script>
+<script src="../assets/ajustes.js" defer></script>
+<script src="../assets/compartir.js" defer></script>
+</body>
+</html>
